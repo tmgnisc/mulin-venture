@@ -3,38 +3,43 @@
 import { motion } from 'framer-motion'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowRight, Leaf, MapPin, School, Users } from 'lucide-react'
+import { ArrowRight, Leaf, MapPin } from 'lucide-react'
 import { Navigation } from '@/components/mulin/navigation'
 import { Footer } from '@/components/mulin/footer'
 import { PageBreadcrumb } from '@/components/mulin/page-breadcrumb'
 import { getWhatsAppLink } from '@/lib/whatsapp'
-import { useEffect, useRef, useState } from 'react'
 import { Button } from '@/components/ui/button'
 
 const programs = [
   {
     title: 'Plant Art Workshops',
-    text: 'Hands-on sessions where participants create living art — moss frames, terrariums, and botanical arrangements for their homes and schools.',
+    text: 'Hands-on sessions where participants create living art — moss frames, terrariums, and botanical arrangements.',
+    href: '/services/plant-art-workshops',
   },
   {
     title: 'School Greening Program',
-    text: 'We partner with schools to design and install green roofs, native gardens, and outdoor learning spaces that connect students with nature.',
+    text: 'We partner with schools to design green roofs, native gardens, and outdoor learning spaces.',
+    href: '/services/landscape-rooftop-greening-design',
   },
   {
     title: 'Community Green Spaces',
-    text: 'Collaborating with neighbourhoods to transform vacant lots and underused areas into thriving community gardens and pocket parks.',
+    text: 'With neighbourhoods, we turn vacant lots and underused areas into community gardens and pocket parks.',
+    href: '/services/landscape-rooftop-greening-design',
   },
   {
     title: 'Biophilic Design Talks',
-    text: 'Interactive presentations on biophilic design principles, native plants, and sustainable urban living for community groups and organizations.',
+    text: 'Interactive talks on biophilic design, native plants, and sustainable urban living.',
+    href: '/services/biophilic-design',
   },
   {
     title: 'Rooftop Garden Installations',
-    text: 'Working with residential and commercial buildings to convert rooftops into productive green spaces that cool, insulate, and support biodiversity.',
+    text: 'We convert rooftops into productive green spaces that cool, insulate, and support biodiversity.',
+    href: '/services/landscape-rooftop-greening-design',
   },
   {
     title: 'Biodiversity Awareness Drives',
-    text: 'Neighborhood initiatives that educate on local flora and fauna, encouraging wildlife-friendly gardening and native plant stewardship.',
+    text: 'Neighbourhood initiatives on local flora and fauna, and wildlife-friendly gardening.',
+    href: '/products/biodiversity-toolkit',
   },
 ]
 
@@ -84,47 +89,7 @@ const rise = {
   show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.16, 1, 0.3, 1] } },
 }
 
-function CountUp({
-  to,
-  suffix = '',
-  duration = 1200,
-  start,
-}: {
-  to: number
-  suffix?: string
-  duration?: number
-  start: boolean
-}) {
-  const [value, setValue] = useState(0)
-
-  useEffect(() => {
-    if (!start) return
-    let frame = 0
-    const totalFrames = Math.max(1, Math.round(duration / 16))
-    const timer = setInterval(() => {
-      frame += 1
-      const progress = frame / totalFrames
-      const eased = 1 - Math.pow(1 - progress, 3)
-      const next = Math.round(to * Math.min(1, eased))
-      setValue(next)
-      if (frame >= totalFrames) clearInterval(timer)
-    }, 16)
-
-    return () => clearInterval(timer)
-  }, [duration, start, to])
-
-  return (
-    <span>
-      {value}
-      {suffix}
-    </span>
-  )
-}
-
 export default function CommunityPage() {
-  const [startCount, setStartCount] = useState(false)
-  const hasStarted = useRef(false)
-
   return (
     <>
       <Navigation />
@@ -170,55 +135,6 @@ export default function CommunityPage() {
         </section>
 
         <motion.section
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.7 }}
-          transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
-          onViewportEnter={() => {
-            if (hasStarted.current) return
-            hasStarted.current = true
-            setStartCount(true)
-          }}
-          className="mt-6 px-6 text-white md:mt-8 md:px-10"
-        >
-          <div className="mx-auto grid max-w-6xl gap-8 rounded-2xl border border-[#9A5B3F]/20 bg-[#9A5B3F] px-6 py-7 shadow-[0_10px_30px_rgba(62,38,18,0.18)] md:grid-cols-3">
-            <div className="flex items-center gap-4">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white/14">
-                <School className="h-5 w-5" />
-              </div>
-              <div>
-                <p className="font-sans text-5xl font-semibold leading-none">
-                  <CountUp to={5} suffix="+" start={startCount} />
-                </p>
-                <p className="mt-1 text-sm text-white/85">Schools & Partners</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-4">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white/14">
-                <Leaf className="h-5 w-5" />
-              </div>
-              <div>
-                <p className="font-sans text-5xl font-semibold leading-none">
-                  <CountUp to={100} suffix="+" start={startCount} />
-                </p>
-                <p className="mt-1 text-sm text-white/85">Green Projects Completed</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-4">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white/14">
-                <Users className="h-5 w-5" />
-              </div>
-              <div>
-                <p className="font-sans text-5xl font-semibold leading-none">
-                  <CountUp to={100} suffix="+" start={startCount} />
-                </p>
-                <p className="mt-1 text-sm text-white/85">Students Educated</p>
-              </div>
-            </div>
-          </div>
-        </motion.section>
-
-        <motion.section
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: 0.2 }}
@@ -238,7 +154,7 @@ export default function CommunityPage() {
           ))}
         </motion.section>
 
-        <section className="mx-auto max-w-6xl px-6 py-14 md:px-10">
+        <section id="projects" className="mx-auto max-w-6xl px-6 py-14 md:px-10">
           <motion.p
             initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -326,7 +242,7 @@ export default function CommunityPage() {
               variant="outline"
               className="rounded-full border-[#454C23]/30 bg-[#f6faf5] px-6 text-sm tracking-[0.04em] text-[#454C23] hover:border-[#454C23] hover:bg-[#454C23] hover:text-white"
             >
-              <Link href="/community" className="inline-flex items-center gap-2">
+              <Link href="#projects" className="inline-flex items-center gap-2">
                 See All Our Community Projects
                 <ArrowRight className="h-4 w-4" />
               </Link>
@@ -362,6 +278,10 @@ export default function CommunityPage() {
                 </div>
                 <h3 className="font-serif text-[1.55rem] leading-tight text-[#223c30]">{program.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[#3f5648] md:text-base">{program.text}</p>
+                <Link href={program.href} className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-[#737F3C] transition-colors hover:text-[#454C23]">
+                  Explore
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
               </motion.article>
             ))}
           </div>
