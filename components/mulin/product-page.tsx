@@ -147,9 +147,6 @@ export function ProductPage({ content, slugArr }: ProductPageProps) {
               <p className="mt-5 font-sans font-light text-[15px] leading-relaxed text-[#4a564d]">
                 {content.overviewBody}
               </p>
-              <p className="mt-6 font-sans font-light text-sm leading-relaxed text-[#5a6a60]">
-                The layout stays product-led: a strong hero, a compact spec lead, and a clear feature hierarchy.
-              </p>
             </motion.div>
 
             <motion.div className="relative" variants={rise}>
@@ -163,9 +160,6 @@ export function ProductPage({ content, slugArr }: ProductPageProps) {
                   </div>
                   <div className="absolute inset-x-0 bottom-0 p-6 text-white">
                     <p className="text-[10px] uppercase tracking-[0.2em] text-white/60">Primary product view</p>
-                    <p className="mt-3 max-w-md font-sans font-light text-sm leading-relaxed text-white/84">
-                      The right side now holds a single image, so this row reads like a proper product showcase.
-                    </p>
                   </div>
                 </div>
               </div>
@@ -270,9 +264,6 @@ export function ProductPage({ content, slugArr }: ProductPageProps) {
                   A slower, more natural process.
                 </h2>
               </motion.div>
-              <motion.div variants={rise} className="max-w-xl font-sans font-light text-sm leading-relaxed text-[#4a564d]">
-                The process feels like an installation and decision path, which reads more like a product journey.
-              </motion.div>
             </motion.div>
 
             <motion.div className="mt-10 grid gap-6 md:grid-cols-3" initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.16 }} variants={container}>
@@ -315,9 +306,6 @@ export function ProductPage({ content, slugArr }: ProductPageProps) {
               <h2 className="mt-3 max-w-md font-serif font-light text-[clamp(2rem,4vw,3.5rem)] leading-[1.02]">
                 Outcomes that feel like a finished product.
               </h2>
-              <p className="mt-4 max-w-xl font-sans font-light text-sm leading-relaxed text-white/78">
-                The ending stays product-like and conclusive, with enough visual weight to feel intentional.
-              </p>
               <a
                 href={getProductWhatsAppLink(content.title, pagePath)}
                 target="_blank"
