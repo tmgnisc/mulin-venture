@@ -1,35 +1,40 @@
-# tre
+# Mulin Venture
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+Website for **Mulin Venture** — a biophilic design studio in Lalitpur, Nepal. Green roofs, living walls, landscape and rooftop greening, plant art workshops, garden maintenance, and green building rating.
 
-## Built with v0
+Live site: https://www.mulinventure.com
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+## Stack
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_eh9yTm4v1DHyAkT1nuE0EkxuNHye)
+- Next.js 16 (App Router) + React 19 + TypeScript
+- Tailwind CSS 4
+- Framer Motion, Radix UI, react-hook-form + Zod
+- Nodemailer for the consultation form (`/api/consultation`)
 
-## Getting Started
-
-First, run the development server:
+## Develop
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build & lint
 
-## Learn More
+```bash
+npm run build
+npm run lint
+```
 
-To learn more, take a look at the following resources:
+## Deploy
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
+Vercel Git integration — every merge to `main` deploys automatically to production.
 
-<a href="https://v0.app/chat/api/kiro/clone/tmgnisc/tre" alt="Open in Kiro"><img src="https://pdgvvgmkdvyeydso.public.blob.vercel-storage.com/open%20in%20kiro.svg?sanitize=true" /></a>
+## Structure
+
+- `app/` — routes: home, about (+ founder), services (+ detail pages), products, blog, community, consultation, research
+- `components/mulin/` — page sections and templates; service/product content lives in `service-page-data.ts` and `product-page-data.ts`
+- `lib/blog-data.ts` — blog posts (hardcoded, no CMS)
+- `lib/whatsapp.ts` — WhatsApp number and link helpers
+- `public/` — photos and brand assets
