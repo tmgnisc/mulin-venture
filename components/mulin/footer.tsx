@@ -1,35 +1,17 @@
 'use client'
 
 import Image from 'next/image'
-import { useState } from 'react'
-import { InstagramIcon, FacebookIcon, TikTokIcon, ArrowRight } from './svg-assets'
+import { InstagramIcon, FacebookIcon, TikTokIcon } from './svg-assets'
 import { getWhatsAppLink } from '@/lib/whatsapp'
 
-const shopLinks = [
-  { label: 'Our Plants', href: '#' },
-  { label: 'Custom Orders', whatsapp: true },
-  { label: 'Gift Sets', href: '#' },
-  { label: 'Corporate & Office', href: '#' },
-  { label: 'Event Rentals', href: '#' },
-]
+const MAPS_URL =
+  'https://www.google.com/maps/search/?api=1&query=Hotel+Harmony+Bistro+Jhamsikhel+Lalitpur'
 
-const companyLinks = [
-  { label: 'About Mulin Venture', href: '#about' },
-  { label: 'Our Process', href: '#' },
-  { label: 'FAQ', href: '#faq' },
-  { label: 'Press & Media', href: '#' },
-  { label: 'Careers', href: '#' },
-]
+const shopLinks = [{ label: 'Custom Orders', whatsapp: true }]
+
+const companyLinks = [{ label: 'About Mulin Venture', href: '/about' }]
 
 export function Footer() {
-  const [email, setEmail] = useState('')
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
-    // Handle newsletter signup
-    setEmail('')
-  }
-
   return (
     <footer className="bg-ink text-white/70">
       {/* Main Footer */}
@@ -148,30 +130,16 @@ export function Footer() {
               Get In Touch
             </h4>
 
-            {/* Newsletter Form */}
-            <form onSubmit={handleSubmit} className="mb-6">
-              <div className="flex items-center border-b border-white/30 pb-2">
-                <input
-                  type="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="Your email address"
-                  className="flex-1 bg-transparent font-sans text-sm text-white placeholder:text-white/40 outline-none"
-                  aria-label="Email address"
-                  suppressHydrationWarning
-                />
-                <button
-                  type="submit"
-                  className="text-white/50 hover:text-gold transition-colors"
-                  aria-label="Subscribe"
-                >
-                  <ArrowRight className="w-5 h-5" />
-                </button>
-              </div>
-            </form>
-
             <div className="space-y-2">
               <p className="font-sans text-sm">Lalitpur, Nepal</p>
+              <a
+                href={MAPS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block font-sans text-sm hover:text-gold transition-colors"
+              >
+                Hotel Harmony Bistro, Jhamsikhel — View on map
+              </a>
               <a
                 href="tel:+9779847519689"
                 className="block font-sans text-sm hover:text-gold transition-colors"
@@ -195,10 +163,6 @@ export function Footer() {
           <div className="flex items-center justify-center">
             <p className="text-center font-sans text-xs text-white/40">
               © 2026 Mulin Venture. All rights reserved.
-              <span className="mx-2">|</span>
-              <a href="#" className="hover:text-gold transition-colors">Privacy</a>
-              <span className="mx-2">|</span>
-              <a href="#" className="hover:text-gold transition-colors">Terms</a>
               <span className="mx-2">|</span>
               Developed by <a href="https://nirvixtech.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">Nirvix Technology</a>
             </p>
