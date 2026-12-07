@@ -76,12 +76,6 @@ export default function FounderPage() {
                 className="object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-transparent" />
-              <div className="absolute bottom-0 left-0 right-0 p-6">
-                <p className="text-xs tracking-[0.2em] text-[#dbe8de]">FOUNDER&apos;S MESSAGE</p>
-                <p className="mt-2 max-w-md text-sm leading-relaxed text-white/85">
-                  &ldquo;Sustainable cities begin when we design every space as part of nature, not apart from it.&rdquo;
-                </p>
-              </div>
             </motion.div>
           </motion.div>
         </section>
@@ -105,10 +99,6 @@ export default function FounderPage() {
                   &ldquo;Sustainable cities begin when we design every space as part of nature, not apart from it.&rdquo;
                 </p>
               </blockquote>
-
-              <p className="mt-6 max-w-xl leading-relaxed text-[#3d5145]">
-                Monica Neupane founded Mulin Venture to build environmentally responsible and socially conscious green spaces that nurture wellbeing and biodiversity in urban life.
-              </p>
 
               <p className="mt-4 max-w-xl leading-relaxed text-[#3d5145]">
                 Her work bridges biophilic design, community learning, and indigenous ecological knowledge, helping clients and communities create spaces that actively support climate-positive outcomes.
