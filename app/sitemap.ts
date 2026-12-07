@@ -1,13 +1,13 @@
 import type { MetadataRoute } from 'next'
 import { blogPosts } from '@/lib/blog-data'
 import { serviceHubItems } from '@/components/mulin/service-page-data'
-import { productSlugs } from '@/components/mulin/product-page-data'
+import { productSlugs, subcategoryPaths } from '@/components/mulin/product-page-data'
 
 export const dynamic = 'force-static'
 
 const BASE_URL = 'https://www.mulinventure.com'
 
-const today = '2026-07-24'
+const today = new Date().toISOString().slice(0, 10)
 
 function localDate(value: string): string {
   const date = new Date(value)
@@ -24,6 +24,7 @@ const pages: {
 }[] = [
   { path: '', lastModified: today, changeFrequency: 'weekly', priority: 1.0 },
   { path: '/about', lastModified: today, changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/about/founder', lastModified: today, changeFrequency: 'monthly', priority: 0.7 },
   { path: '/blog', lastModified: today, changeFrequency: 'weekly', priority: 0.8 },
   ...blogPosts.map((post) => ({
     path: `/blog/${post.slug}`,
@@ -41,6 +42,12 @@ const pages: {
   { path: '/products', lastModified: today, changeFrequency: 'monthly', priority: 0.8 },
   ...productSlugs.map((slug) => ({
     path: `/products/${slug}`,
+    lastModified: today,
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  })),
+  ...subcategoryPaths.map(({ parent, child }) => ({
+    path: `/products/${parent}/${child}`,
     lastModified: today,
     changeFrequency: 'monthly' as const,
     priority: 0.7,
