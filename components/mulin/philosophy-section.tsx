@@ -28,9 +28,6 @@ export function PhilosophySection() {
       <div className="max-w-[1320px] mx-auto px-[clamp(20px,5vw,80px)] pt-[clamp(60px,8vw,100px)]">
         <div className="text-center mb-12" id="mission" data-aos="fade-up">
           <span className="inline-block text-[11px] uppercase tracking-[0.2em] text-sage mb-4">✦ Our Mission</span>
-          <h2 className="font-serif text-ink" style={{ fontSize: 'clamp(2rem, 4vw, 3.5rem)' }}>
-            Nurture through Nature
-          </h2>
           <p className="mx-auto mt-4 max-w-3xl font-sans font-light text-ink-soft leading-relaxed">
             To create environmentally responsible and socially conscious green spaces that
             actively contribute to sustainable carbon-absorbing havens.
