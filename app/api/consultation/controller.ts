@@ -10,11 +10,11 @@ import { consultationSchema } from '@/lib/schema'
 // }
 
 const serviceLabelMap: Record<string, string> = {
-  'leed-certification': 'LEED Certification',
-  'well-certification': 'WELL Certification',
-  'sustainable-building-design': 'Sustainable Building Design',
-  kokedama: 'Kokedama',
-  tippy: 'Tippy',
+  'biophilic-design': 'Biophilic Design',
+  'landscape-rooftop-greening-design': 'Landscape & Rooftop Greening Design',
+  'green-building-rating-system': 'Green Building Rating System',
+  'plant-art-workshops': 'Plant Art Workshops',
+  'garden-maintenance': 'Garden Maintenance',
 }
 
 export async function handleConsultationPost(request: Request) {

@@ -1,11 +1,11 @@
 import { z } from 'zod'
 
 export const consultationServiceTypes = [
-  'leed-certification',
-  'well-certification',
-  'sustainable-building-design',
-  'kokedama',
-  'tippy',
+  'biophilic-design',
+  'landscape-rooftop-greening-design',
+  'green-building-rating-system',
+  'plant-art-workshops',
+  'garden-maintenance',
 ] as const
 
 export const consultationSchema = z.object({

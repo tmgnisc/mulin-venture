@@ -1,6 +1,10 @@
 'use client'
 
+import Link from 'next/link'
 import { TropicalLeaf, MonsteraLeaf } from './svg-assets'
+
+const WORKSHOP_FORM_URL =
+  'https://docs.google.com/forms/d/e/1FAIpQLScm-Yxm_SAbAaLwAcw_qrb2XZHwlxdkGdFF_jJlu_AXdD4HJA/viewform'
 
 export function CTABanner() {
   return (
@@ -21,7 +25,8 @@ export function CTABanner() {
         </div>
 
         <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
-          <article
+          <Link
+            href="/consultation"
             className="group rounded-2xl border border-moss/8 bg-white/80 p-7 shadow-[0_10px_24px_rgba(16,28,20,0.06)] backdrop-blur-sm transform-gpu will-change-transform transition-all duration-1000 ease-[cubic-bezier(0.19,1,0.22,1)] hover:-translate-y-2 hover:border-sage/35 hover:shadow-[0_16px_30px_rgba(16,28,20,0.10)]"
             data-aos="fade-up"
             data-aos-delay="0"
@@ -35,9 +40,12 @@ export function CTABanner() {
             <p className="font-sans font-light leading-relaxed text-moss/65">
               Start with a biophilic design conversation tailored to your goals and your space.
             </p>
-          </article>
+          </Link>
 
-          <article
+          <a
+            href={WORKSHOP_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="group rounded-2xl border border-moss/8 bg-white/80 p-7 shadow-[0_10px_24px_rgba(16,28,20,0.06)] backdrop-blur-sm transform-gpu will-change-transform transition-all duration-1000 ease-[cubic-bezier(0.19,1,0.22,1)] hover:-translate-y-2 hover:border-gold/40 hover:shadow-[0_16px_30px_rgba(16,28,20,0.10)]"
             data-aos="fade-up"
             data-aos-delay="100"
@@ -49,9 +57,10 @@ export function CTABanner() {
             <p className="font-sans font-light leading-relaxed text-moss/65">
               Attend plant art workshops and learn practical biophilic and biodiversity skills.
             </p>
-          </article>
+          </a>
 
-          <article
+          <Link
+            href="/services/green-building-rating-system"
             className="group rounded-2xl border border-moss/8 bg-white/80 p-7 shadow-[0_10px_24px_rgba(16,28,20,0.06)] backdrop-blur-sm transform-gpu will-change-transform transition-all duration-1000 ease-[cubic-bezier(0.19,1,0.22,1)] hover:-translate-y-2 hover:border-moss/25 hover:shadow-[0_16px_30px_rgba(16,28,20,0.10)]"
             data-aos="fade-up"
             data-aos-delay="200"
@@ -65,7 +74,7 @@ export function CTABanner() {
             <p className="font-sans font-light leading-relaxed text-moss/65">
               Request a Green Building Rating assessment to track carbon and biodiversity outcomes.
             </p>
-          </article>
+          </Link>
         </div>
       </div>
     </section>

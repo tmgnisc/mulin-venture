@@ -212,11 +212,11 @@ export default function ConsultationPage() {
                   {...register('serviceType')}
                   className="mt-2 w-full rounded-xl border border-ink/15 bg-[#FFFFFF] px-4 py-3 text-sm text-ink outline-none transition focus:border-sage focus:ring-2 focus:ring-sage/15"
                 >
-                  <option value="leed-certification">LEED Certification</option>
-                  <option value="well-certification">WELL Certification</option>
-                  <option value="sustainable-building-design">Sustainable Building Design</option>
-                  <option value="kokedama">Kokedama by Mulin</option>
-                  <option value="tippy">Tippy</option>
+                  <option value="biophilic-design">Biophilic Design</option>
+                  <option value="landscape-rooftop-greening-design">Landscape & Rooftop Greening Design</option>
+                  <option value="green-building-rating-system">Green Building Rating System</option>
+                  <option value="plant-art-workshops">Plant Art Workshops</option>
+                  <option value="garden-maintenance">Garden Maintenance</option>
                 </select>
                 {errors.serviceType ? <p className="mt-1 text-xs text-red-700">{errors.serviceType.message}</p> : null}
               </motion.label>
