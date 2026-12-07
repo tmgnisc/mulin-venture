@@ -115,7 +115,7 @@ const servicePages: Record<string, ServicePageContent> = {
         },
         {
           title: 'We prioritise sustainability',
-          body: 'At Mulin, our landscapes are built to last — without compromising nature. We prioritize sustainable materials and systems that work with the environment to create beautiful, functional, and regenerative spaces. These heavy-duty turf pavers represent our commitment to permeable solutions that allow rainwater to return to the earth, reducing runoff and supporting healthy soils, durability and low maintenance, and green integration, blending hardscapes with living systems.',
+          body: 'At Mulin, our landscapes are built to last — without compromising nature. We prioritise sustainable materials and systems that work with the environment to create beautiful, functional, and regenerative spaces. These heavy-duty turf pavers represent our commitment to permeable solutions that allow rainwater to return to the earth, reducing runoff and supporting healthy soils, durability and low maintenance, and green integration, blending hardscapes with living systems.',
           image: '/brand/water-efficient-pavers.jpg',
           alt: 'Layers of water efficient pavers',
           caption: 'Layers of water efficient pavers',
@@ -340,6 +340,14 @@ export function getServicePageContent(slug: string) {
   return servicePages[resolved]
 }
 
+const serviceHubImages: Record<string, string> = {
+  'biophilic-design': '/livingmosswall.jpg',
+  'landscape-rooftop-greening-design': '/roof.jpg',
+  'green-building-rating-system': '/brand/lifecycle-assessment.jpg',
+  'plant-art-workshops': '/plantartworkshop.jpg',
+  'garden-maintenance': '/wall.jpg',
+}
+
 export const serviceHubItems = Object.values(servicePages).map((page, index) => ({
   id: page.slug,
   href: `/services/${page.slug}`,
@@ -348,4 +356,5 @@ export const serviceHubItems = Object.values(servicePages).map((page, index) => 
   title: page.title,
   summary: page.summary,
   accent: page.accent,
+  image: serviceHubImages[page.slug],
 }))

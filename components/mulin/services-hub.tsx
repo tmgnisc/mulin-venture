@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
 import { motion, type Variants } from 'framer-motion'
 import { ArrowRight } from './svg-assets'
 import { getWhatsAppLink } from '@/lib/whatsapp'
@@ -85,29 +86,6 @@ export function ServicesHub() {
                 </Link>
               </motion.div>
             </div>
-
-            <motion.div variants={item} className="grid grid-cols-3 gap-3 rounded-[30px] border border-white/10 bg-white/5 p-4 backdrop-blur-md">
-              <div className="rounded-2xl border border-white/10 bg-white/10 p-4">
-                <p className="text-[10px] uppercase tracking-[0.22em] text-white/55">Detailed pages</p>
-                <p className="mt-2 font-serif text-3xl leading-none text-white">05</p>
-              </div>
-              <div className="rounded-2xl border border-white/10 bg-white/10 p-4">
-                <p className="text-[10px] uppercase tracking-[0.22em] text-white/55">Card system</p>
-                <p className="mt-2 font-serif text-3xl leading-none text-white">01</p>
-              </div>
-              <div className="rounded-2xl border border-white/10 bg-white/10 p-4">
-                <p className="text-[10px] uppercase tracking-[0.22em] text-white/55">Motion style</p>
-                <p className="mt-2 font-serif text-3xl leading-none text-white">FX</p>
-              </div>
-              <div className="col-span-3 rounded-2xl border border-white/10 bg-white/10 p-5">
-                <div className="flex items-center justify-between">
-                  <p className="text-[11px] uppercase tracking-[0.22em] text-white/60">Navigation</p>
-                </div>
-                <p className="mt-3 text-sm leading-relaxed text-white/80">
-                  Each service opens into a dedicated page with context, process, and clear outcomes.
-                </p>
-              </div>
-            </motion.div>
           </motion.div>
         </section>
 
@@ -132,6 +110,9 @@ export function ServicesHub() {
               >
 
                 <div className="relative flex h-full min-h-64 flex-col justify-between">
+                  <div className="relative -mx-6 -mt-6 mb-6 h-44 overflow-hidden">
+                    <Image src={service.image} alt={service.title} fill className="object-cover" />
+                  </div>
                   <div className="flex items-start justify-between gap-4">
                     <div>
                       <p className="text-[10px] uppercase tracking-[0.22em] text-[#73837b]">{service.eyebrow}</p>
