@@ -7,47 +7,50 @@ const services = [
   {
     slug: 'biophilic-design',
     title: 'Biophilic Design',
-    eyebrow: 'Core Service',
+    eyebrow: 'Core Service / Nature-Led Spaces',
     tone: 'dark',
     layout: 'md:col-span-7 md:row-span-2 min-h-[460px]',
-    image:
-      'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=80',
+    image: '/livingmosswall.jpg',
     summary:
       'End-to-end design that places nature at the heart of every decision from material selection and plant placement to lighting, texture, and air flow. We design spaces that are measurably better for the people who use them.',
   },
   {
     slug: 'landscape-rooftop-greening-design',
     title: 'Landscape & Rooftop Greening Design',
-    eyebrow: 'Urban Ecology',
+    eyebrow: 'Exterior Systems / Urban Ecology',
     tone: 'image',
     layout: 'md:col-span-5 min-h-[220px]',
+    image: '/roof.jpg',
     summary:
       'Transforming underused rooftops and exterior spaces into productive green environments. Our landscape designs combine aesthetic vision with ecological function, supporting native species while creating spaces people love.',
   },
   {
     slug: 'green-building-rating-system',
     title: 'Green Building Rating System',
-    eyebrow: 'Assessment',
-    tone: 'light',
+    eyebrow: 'Assessment / Advisory',
+    tone: 'image',
     layout: 'md:col-span-4 min-h-[280px]',
+    image: '/brand/lifecycle-assessment.jpg',
     summary:
       'A structured assessment and advisory service that measures the environmental performance of interior and exterior spaces. We help clients understand their carbon footprint, biodiversity impact, and nature-based solution potential and how to improve each one.',
   },
   {
     slug: 'plant-art-workshops',
     title: 'Plant Art Workshops',
-    eyebrow: 'Community Learning',
-    tone: 'accent',
+    eyebrow: 'Community Learning / Hands-On',
+    tone: 'image',
     layout: 'md:col-span-4 min-h-[280px]',
+    image: '/plantartworkshop.jpg',
     summary:
       'Hands-on community workshops where participants create their own plant art pieces while learning about biophilic design, indigenous plant knowledge, and the benefits of living with nature. Available for schools, organisations, and public events.',
   },
   {
     slug: 'garden-maintenance',
     title: 'Garden Maintenance',
-    eyebrow: 'Long-Term Care',
-    tone: 'banner',
+    eyebrow: 'Stewardship / Ongoing Care',
+    tone: 'image',
     layout: 'md:col-span-4 min-h-[280px]',
+    image: '/wall.jpg',
     summary:
       'Ongoing care and maintenance for living walls, rooftop gardens, and planted interiors. We ensure every green space we create continues to thrive, keeping ecosystems healthy and clients confident.',
   },
@@ -96,7 +99,7 @@ export function BentoServices() {
               {(service.tone === 'image' || service.image) && (
                 <>
                   <img
-                    src={service.image ?? 'https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1600&q=80'}
+                    src={service.image}
                     alt={
   service.slug === 'biophilic-design'
     ? 'Biophilic interior with layered greenery, natural light, and sustainable materials'
