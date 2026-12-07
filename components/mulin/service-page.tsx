@@ -148,25 +148,6 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
               <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-[#496055]">
                 {content.overviewBody}
               </p>
-              <div className="mt-8 space-y-3">
-                {content.features.map((feature, index) => (
-                  <motion.div
-                    key={feature.title}
-                    variants={rise}
-                    whileHover={{ x: 6 }}
-                    transition={{ type: 'spring', stiffness: 260, damping: 20 }}
-                    className="flex items-start gap-4 rounded-[18px] border border-[#d7dfda] bg-white/75 p-4 shadow-[0_12px_28px_rgba(18,31,25,0.04)]"
-                  >
-                    <div className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#454C23] text-[11px] text-white">
-                      0{index + 1}
-                    </div>
-                    <div>
-                      <h3 className="font-serif text-xl leading-tight text-[#454C23]">{feature.title}</h3>
-                      <p className="mt-2 text-sm leading-relaxed text-[#737F3C]">{feature.body}</p>
-                    </div>
-                  </motion.div>
-                ))}
-              </div>
             </motion.div>
 
             <motion.div className="grid gap-4 md:grid-cols-2" variants={container}>
@@ -250,7 +231,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
               </motion.div>
               <motion.div variants={rise} className="rounded-[24px] border border-[#d6ddd7] bg-white px-5 py-4 shadow-[0_12px_28px_rgba(18,31,25,0.05)]">
                 <p className="text-sm leading-relaxed text-[#52665c]">
-                  {content.approach?.subtitle || 'Our approach combines ecological science with thoughtful design to create spaces that thrive.'}
+                  {content.process.map((item) => item.title).join('  →  ')}
                 </p>
               </motion.div>
             </motion.div>
@@ -298,9 +279,6 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
               <h2 className="mt-3 max-w-md font-serif text-[clamp(2rem,3.2vw,3rem)] leading-[1.02]">
                 Practical outcomes, not abstract promises.
               </h2>
-              <p className="mt-4 max-w-xl text-sm leading-relaxed text-white/76">
-                The page structure is intentionally calm so the content reads like a real project brief, even while the route is still being built out.
-              </p>
               <a
                 href={getProductWhatsAppLink(content.title, pagePath)}
                 target="_blank"
