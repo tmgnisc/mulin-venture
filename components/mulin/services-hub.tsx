@@ -42,7 +42,7 @@ export function ServicesHub() {
           <div className="absolute right-[-6rem] bottom-[-4rem] h-72 w-72 rounded-full bg-[#8C9A4B]/10 blur-3xl" />
 
           <motion.div
-            className="relative mx-auto grid max-w-[1320px] gap-10 px-[clamp(20px,5vw,80px)] pt-4 pb-16 lg:grid-cols-[1.02fr_0.98fr] lg:items-end lg:pb-20"
+            className="relative mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] pt-4 pb-16 lg:pb-20"
             initial="hidden"
             animate="show"
             variants={container}
