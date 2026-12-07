@@ -9,12 +9,12 @@ export const organizationSchema = {
   logo: `${SITE_URL}/logo-mulin.png`,
   slogan: 'Nurture through Nature',
   description:
-    'Mulin Venture is a biophilic design studio in Kathmandu, Nepal. We specialize in green roofs, living walls, landscape and rooftop greening, plant art workshops, garden maintenance, and sustainable building design.',
+    'Mulin Venture is a biophilic design studio in Lalitpur, Nepal. We specialize in green roofs, living walls, landscape and rooftop greening, plant art workshops, garden maintenance, and sustainable building design.',
   email: 'info@mulinventure.com',
   telephone: '+977-9847519689',
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Kathmandu',
+    addressLocality: 'Lalitpur',
     addressCountry: 'NP',
   },
   areaServed: {
@@ -68,15 +68,15 @@ export const faqSchema = {
       name: 'What products do you offer?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Our product range includes plant art products (including Kokedama), moss and living walls, and a biodiversity toolkit for homes, schools, and organizations across Nepal.',
+        text: 'Our product range includes plant art products (including Kokedama), Moss Walls & Living Walls, and a biodiversity toolkit for homes, schools, and organisations across Nepal.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Do you run workshops for schools and organizations?',
+      name: 'Do you run workshops for schools and organisations?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Our plant art workshops are available for schools, organizations, and public events, with biophilic design and biodiversity learning built in.',
+        text: 'Yes. Our plant art workshops are available for schools, organisations, and public events, with biophilic design and biodiversity learning built in.',
       },
     },
     {
@@ -143,7 +143,7 @@ export const testimonialsSchema = {
   aggregateRating: {
     '@type': 'AggregateRating',
     ratingValue: 5,
-    reviewCount: 6,
+    reviewCount: 5,
     bestRating: 5,
   },
 }

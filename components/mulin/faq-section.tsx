@@ -16,12 +16,12 @@ const faqs = [
   {
     question: 'What products do you offer?',
     answer:
-      'Our product range includes plant art products, moss and living walls, and a biodiversity toolkit for homes, schools, and organizations.',
+      'Our product range includes plant art products, Moss Walls & Living Walls, and a biodiversity toolkit for homes, schools, and organisations.',
   },
   {
-    question: 'Do you run workshops for schools and organizations?',
+    question: 'Do you run workshops for schools and organisations?',
     answer:
-      'Yes. Our plant art workshops are available for schools, organizations, and public events, with biophilic design and biodiversity learning built in.',
+      'Yes. Our plant art workshops are available for schools, organisations, and public events, with biophilic design and biodiversity learning built in.',
   },
   {
     question: 'How do you measure environmental impact?',

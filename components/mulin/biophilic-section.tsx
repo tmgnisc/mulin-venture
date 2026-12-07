@@ -27,7 +27,7 @@ export function BiophilicSection() {
             </p>
             <p className="font-sans font-light text-ink-soft leading-relaxed mb-8">
               By integrating natural elements into our built environments, we can reduce stress, 
-              enhance creativity and clarity of thought, improve our well-being, and expedite healing.
+              enhance creativity and clarity of thought, improve our wellbeing, and expedite healing.
             </p>
 
             {/* Pull Quote */}

@@ -25,7 +25,7 @@ This kokedama care guide explains how to water it, where to place it and how to 
 
 Water your kokedama when the ball feels light, by soaking it in a bowl for about ten minutes. Keep it in bright, indirect light, away from harsh sun and cold drafts. Mist the moss to keep it green, and adjust how often you water as the seasons change.
 
-![Healthy kokedama moss ball resting on a dish at home](/kokedama-care-guide.png)
+![Healthy kokedama moss ball resting on a dish at home](/kokedama-hero.png)
 
 ## Kokedama care guide: judge it by weight
 
@@ -153,8 +153,8 @@ Nurture through Nature.`,
     category: 'Plant Art Workshops',
     date: 'November 6, 2026',
     readTime: '7 min read',
-    image: '/kokedama-care-guide.png',
-    alt: 'Healthy kokedama moss ball resting on a dish at home — kokedama-care-guide',
+    image: '/kokedama-hero.png',
+    alt: 'Healthy kokedama moss ball resting on a dish at home',
     author: 'Monica Neupane',
   },
   {
@@ -636,15 +636,15 @@ Nurture through Nature.`,
   },
   {
     slug: 'how-plants-in-office-help',
-    title: 'How Plants in the Office Help: A Complete Guide to Workplace Well-Being',
+    title: 'How Plants in the Office Help: A Complete Guide to Workplace Wellbeing',
     excerpt: 'Discover how introducing indoor plants into your office can improve air quality, boost productivity, and create a healthier work environment for your team.',
     content: `The modern office is often associated with fluorescent lighting, air-conditioned air, and sterile surfaces. While these elements define conventional workspaces, they also contribute to an environment that can feel disconnected from the natural world. Introducing plants into the office is one of the most effective and accessible ways to counter this disconnect, delivering measurable benefits for employee health, productivity, and overall workplace satisfaction.
 
 This guide explores the science behind why plants matter in professional settings, the specific benefits they offer, and practical strategies for integrating greenery into any office environment.
 
-## The Science Behind Plants and Workplace Well-Being
+## The Science Behind Plants and Workplace Wellbeing
 
-The concept of biophilia, popularised by biologist E.O. Wilson, describes the innate human tendency to seek connections with nature. When this connection is absent, as it often is in conventional office environments, people experience measurable declines in cognitive performance and emotional well-being.
+The concept of biophilia, popularised by biologist E.O. Wilson, describes the innate human tendency to seek connections with nature. When this connection is absent, as it often is in conventional office environments, people experience measurable declines in cognitive performance and emotional wellbeing.
 
 Research published in the Journal of Experimental Psychology found that employees working in offices with plants demonstrated 15% higher levels of productivity compared to those in minimalist environments. Studies using heart rate monitoring and EEG measurements have also shown that exposure to indoor greenery reduces cortisol levels, lowers blood pressure, and increases alpha-wave activity associated with relaxed alertness.
 
@@ -672,7 +672,7 @@ Plants also support creative thinking. A study published in the Journal of Exper
 
 ## Better Employee Retention and Attraction
 
-In today's competitive job market, workplace environment plays a significant role in employee satisfaction and retention. A survey by the Royal Horticultural Society found that 62% of employees believed that office plants would make them more likely to stay with their employer. Similarly, 68% of employees felt that office plants indicated that their employer cared about their well-being.
+In today's competitive job market, workplace environment plays a significant role in employee satisfaction and retention. A survey by the Royal Horticultural Society found that 62% of employees believed that office plants would make them more likely to stay with their employer. Similarly, 68% of employees felt that office plants indicated that their employer cared about their wellbeing.
 
 For organisations looking to attract top talent, a green office environment sends a clear message: this is a workplace that values its people.
 
@@ -694,13 +694,13 @@ Integrating plants into an office does not require a major renovation. The follo
 
 Modern office greening projects increasingly benefit from technological solutions. Smart irrigation systems, environmental sensors, and automated lighting can help maintain optimal conditions for indoor plants while minimising maintenance effort. Companies that specialise in digital solutions, such as [Nirvix Technology](https://www.nirvixtech.com/), can help organisations develop custom applications and systems to monitor and manage their workplace greenery alongside other building management functions.
 
-The integration of technology and nature represents a forward-thinking approach to workplace design, one that recognises that human well-being depends on both.
+The integration of technology and nature represents a forward-thinking approach to workplace design, one that recognises that human wellbeing depends on both.
 
 ## Long-Term Benefits for Organisations
 
 The benefits of office plants extend beyond immediate improvements in air quality and employee satisfaction. Organisations that invest in green workspaces often report:
 
-- Reduced absenteeism due to improved health and well-being
+- Reduced absenteeism due to improved health and wellbeing
 - Lower healthcare costs associated with stress-related conditions
 - Enhanced brand image and corporate social responsibility credentials
 - Increased employee engagement and collaborative behaviour
@@ -709,7 +709,7 @@ These long-term benefits make office plants not merely an aesthetic choice but a
 
 ## Conclusion
 
-Introducing plants into the office is a simple, cost-effective, and evidence-based approach to improving workplace well-being. From enhanced air quality and reduced stress to increased productivity and better employee retention, the benefits are substantial and well-documented.
+Introducing plants into the office is a simple, cost-effective, and evidence-based approach to improving workplace wellbeing. From enhanced air quality and reduced stress to increased productivity and better employee retention, the benefits are substantial and well-documented.
 
 Whether you are a small startup or a large corporation, integrating greenery into your workspace is an investment that pays dividends in employee health, satisfaction, and performance. The evidence is clear: plants in the office are not a luxury but a necessity for any organisation that values its people.
 

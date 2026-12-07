@@ -282,7 +282,7 @@ const productPages: Record<string, ProductPageContent> = {
     features: [
       {
         title: 'Action-ready resources',
-        body: 'Tools and guides are designed for immediate application in homes, schools, and organizations.',
+        body: 'Tools and guides are designed for immediate application in homes, schools, and organisations.',
       },
       {
         title: 'Indigenous ecological grounding',
