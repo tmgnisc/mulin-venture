@@ -256,7 +256,7 @@ export default function AboutPage() {
               Beyond its products and services, Mulin Venture fosters a deeper connection between people and the natural world, offering spaces and experiences that invite them to slow down, create, and reconnect with themselves amid the pace of urban life.
             </p>
             <p className="mt-4 max-w-3xl leading-relaxed text-[#3d5145]">
-              To date, the company has served more than 200+ clients. We have been supported with Phase 1st seed fund by Red Cross IFRC Limitless Academy and it is powered by a growing team of six full-time employees incorporating environment sciences, IT and architectural professionals alongside dedicated interns who contribute to project delivery, research, community engagement, and daily operations.
+              To date, the company has served more than 200 clients. We have been supported with a Phase 1 seed fund from Red Cross IFRC Limitless Academy and it is powered by a growing team of six full-time employees incorporating environment sciences, IT and architectural professionals alongside dedicated interns who contribute to project delivery, research, community engagement, and daily operations.
             </p>
           </motion.div>
 
@@ -287,7 +287,7 @@ export default function AboutPage() {
             <p className="text-xs tracking-[0.16em] text-[#737F3C]">WHO WE SERVE</p>
             <h2 className="mt-3 font-serif text-4xl text-[#454C23] md:text-5xl">Our Clients</h2>
             <p className="mt-4 max-w-3xl leading-relaxed text-[#3d5145]">
-              We work with homeowners, businesses, schools, and organizations who share our vision for greener, healthier spaces.
+              We work with homeowners, businesses, schools, and organisations who share our vision for greener, healthier spaces.
             </p>
           </motion.div>
 
@@ -365,7 +365,6 @@ export default function AboutPage() {
                 <p className="font-sans text-sm leading-relaxed text-[#3d5145] italic">{item.quote}</p>
                 <div className="mt-6 border-t border-[#d1ddd3] pt-4">
                   <p className="font-sans text-sm font-semibold text-[#454C23]">{item.author}</p>
-                  <p className="text-[11px] uppercase tracking-[0.16em] text-[#737F3C]">{item.role}</p>
                 </div>
               </motion.article>
             ))}
@@ -393,7 +392,7 @@ export default function AboutPage() {
               </div>
               <div className="rounded-2xl border border-[#d7e0d5] bg-white p-6">
                 <p className="text-xs uppercase tracking-[0.16em] text-[#737F3C]">Location</p>
-                <p className="mt-3 text-sm text-[#454C23]">Kathmandu, Nepal</p>
+                <p className="mt-3 text-sm text-[#454C23]">Lalitpur, Nepal</p>
               </div>
             </div>
           </motion.div>
