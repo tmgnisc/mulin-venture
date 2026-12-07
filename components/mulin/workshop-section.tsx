@@ -38,7 +38,7 @@ export function WorkshopSection() {
           <div className="order-1 lg:order-2" data-aos="fade-up" data-aos-delay="100">
             <div className="flex items-center gap-3 mb-4">
               <span className="h-px w-8 bg-sage inline-block" />
-              <span className="text-[11px] uppercase tracking-[0.22em] text-sage font-sans">Join Us In Person</span>
+              <span className="text-[11px] uppercase tracking-[0.22em] text-sage font-sans">Plant Art Workshops</span>
             </div>
             <h2
               className="font-serif text-ink leading-[1.05] mb-5"
@@ -48,9 +48,39 @@ export function WorkshopSection() {
             </h2>
             <p className="font-sans font-light text-ink-soft leading-relaxed mb-9 max-w-lg">
               Hands-on workshops where participants build plant art while learning about biophilic
-              design, biodiversity, and nature-connected living. Available for schools, organizations,
+              design, biodiversity, and nature-connected living. Available for schools, organisations,
               and public events.
             </p>
+
+            {/* Workshop facts */}
+            <div className="mb-10 grid grid-cols-2 gap-4 max-w-lg">
+              <div>
+                <p className="text-[10px] uppercase tracking-[0.22em] text-sage font-sans">When</p>
+                <p className="mt-1 font-sans text-sm font-medium text-ink">Every Saturday</p>
+              </div>
+              <div>
+                <p className="text-[10px] uppercase tracking-[0.22em] text-sage font-sans">Duration</p>
+                <p className="mt-1 font-sans text-sm font-medium text-ink">3 hours</p>
+              </div>
+              <div>
+                <p className="text-[10px] uppercase tracking-[0.22em] text-sage font-sans">Price</p>
+                <p className="mt-1 font-sans text-sm font-medium text-ink">NPR 1,500 per person</p>
+              </div>
+              <div>
+                <p className="text-[10px] uppercase tracking-[0.22em] text-sage font-sans">Where</p>
+                <p className="mt-1 font-sans text-sm font-medium text-ink">
+                  Hotel Harmony Bistro, Jhamsikhel, Lalitpur{' '}
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Hotel+Harmony+Bistro+Jhamsikhel+Lalitpur"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-normal text-sage underline underline-offset-4 hover:text-sage-dark"
+                  >
+                    View on map →
+                  </a>
+                </p>
+              </div>
+            </div>
 
             {/* Highlights */}
             <div className="space-y-6 mb-10">
