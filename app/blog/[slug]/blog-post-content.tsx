@@ -52,7 +52,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
         <section className="relative pt-20 pb-16 md:pb-20 overflow-hidden bg-moss">
           <PageBreadcrumb segments={['blog', post.slug]} />
           <div className="absolute inset-0 opacity-20">
-            <Image src={post.image} alt={post.alt} fill className="object-cover" />
+            <Image src={post.image} alt={post.alt} title={post.alt} fill className="object-cover" />
           </div>
           <div className="absolute inset-0 bg-linear-to-t from-moss via-moss/80 to-moss/60" />
           <div className="relative mx-auto max-w-[800px] px-[clamp(20px,5vw,80px)] text-center">
@@ -103,7 +103,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
               transition={{ duration: 0.5, delay: 0.3 }}
             >
               <div className="aspect-[16/9] relative rounded-xl overflow-hidden mb-10">
-                <Image src={post.image} alt={post.alt} fill className="object-cover" />
+                <Image src={post.image} alt={post.alt} title={post.alt} fill className="object-cover" />
               </div>
             </motion.div>
 
@@ -158,7 +158,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
                   return (
                     <figure key={i} className="my-8">
                       <div className="relative aspect-[16/10] rounded-xl overflow-hidden">
-                        <Image src={imageMatch[2]} alt={imageMatch[1]} fill className="object-cover" />
+                        <Image src={imageMatch[2]} alt={imageMatch[1]} title={imageMatch[1]} fill className="object-cover" />
                       </div>
                       <figcaption className="mt-2 text-center font-sans text-xs text-ink-soft/60">
                         {imageMatch[1]}
@@ -240,6 +240,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
                       <Image
                         src={related.image}
                         alt={related.alt}
+                        title={related.alt}
                         fill
                         className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.06]"
                       />
