@@ -44,7 +44,7 @@ const team = [
   {
     name: 'Sudip Pradhan',
     role: 'Developer',
-    image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80',
+    image: '/team-sudip-pradhan.jpg',
     alt: 'Sudip Pradhan — Developer',
   },
   {
