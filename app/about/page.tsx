@@ -38,7 +38,7 @@ const team = [
   {
     name: 'Aneel Magar',
     role: 'Manager',
-    image: '/team-aneel-magar.jpg',
+    image: '/team-aneel-magar-full.jpg',
     alt: 'Aneel Magar — Manager',
   },
   {
