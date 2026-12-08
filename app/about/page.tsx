@@ -42,12 +42,6 @@ const team = [
     alt: 'Aneel Magar — Manager',
   },
   {
-    name: 'Sudip Pradhan',
-    role: 'Developer',
-    image: '/team-sudip-pradhan.jpg',
-    alt: 'Sudip Pradhan — Developer',
-  },
-  {
     name: 'Saurav Shrestha',
     role: 'Developer',
     image: '/team-saurav-shrestha.png',
@@ -61,6 +55,12 @@ const formerTeam = [
     role: 'Social Media Intern',
     image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=400&q=80',
     alt: 'Aiska Karki — Social Media Intern',
+  },
+  {
+    name: 'Sudip Pradhan',
+    role: 'Developer',
+    image: '/team-sudip-pradhan.jpg',
+    alt: 'Sudip Pradhan — Developer',
   },
 ]
 
