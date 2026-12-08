@@ -13,6 +13,126 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'corporate-wellbeing-workshops-kathmandu',
+    title: 'Team Building with Plants: Corporate Wellbeing Workshops in Kathmandu',
+    excerpt:
+      'A plant workshop gives your team a calm, screen-free break in Kathmandu. How our corporate wellbeing sessions work, and how to plan one.',
+    content: `Most team-building activities have the same problem. They are either too forced or too loud, and by the next Monday nobody remembers them.
+
+A plant workshop works differently. Colleagues sit around a table, work with their hands and make something living. It is calm, creative and a little different from the usual away day.
+
+This post explains how our corporate wellbeing workshops in Kathmandu Valley work, who they suit and how to plan one for your team.
+
+## The short answer
+
+A plant-based team workshop gives your team a screen-free break to make something together, with no experience needed. Everyone takes home a living piece of plant art that keeps reminding them of the day. It suits teams of different sizes, and it supports wellbeing and sustainability goals at the same time.
+
+![A team holding their finished kokedama after a plant art workshop in Lalitpur](/Group.JPG)
+
+## Why plants work for team building
+
+It levels the room. Nobody is an expert at making kokedama or leaf prints, so seniority does not matter. A manager and a new joiner sit side by side as beginners.
+
+It is low pressure. There is no competition, no scoring and no right answer. People can chat or stay quiet, and both are welcome.
+
+It gives screens a rest. Pressing moss, shaping soil and working with natural materials keep hands busy and attention gentle. Many people find it a real break from the day.
+
+It leaves something behind. Everyone goes back to the office with a living plant they made themselves. It sits on a desk or window and carries a little of the day with it.
+
+It fits your values. If your company cares about sustainability, a workshop with natural materials and no plastic pots is an easy, visible way to show it.
+
+## Who it is for
+
+- HR and people teams planning wellbeing activities
+- Team leads who want a relaxed way to bring a team together
+- Start-ups and growing teams welcoming new colleagues
+- NGOs, social enterprises and schools with groups to bring together
+- Companies with sustainability or CSR goals looking for an activity that matches them
+
+## Workshop formats for teams
+
+Choose the one that suits your team and your goals:
+
+- **Kokedama:** each person makes their own moss-ball plant. It is calm, simple and easy for beginners.
+- **Leaf printing:** turning leaves into prints, which is a creative option that suits larger groups.
+- **Big nature canvas:** the team works together on one large piece of art made with natural materials, so it is especially good for collaboration.
+- **Grass weaving:** working with natural fibres using traditional techniques.
+
+Tell us your team size and what you want the day to achieve, and we will suggest the format that fits best.
+
+## What a team session looks like
+
+- **Welcome and settle in.** We introduce the session and the materials, with no pressure to perform.
+- **Guided making.** We take the group through each step and help anyone who needs it.
+- **Time to talk, or not.** The pace is slow, so people can chat or work quietly.
+- **Care tips.** Everyone learns how to look after what they made.
+- **Take it back to the desk.** Each person leaves with their own creation.
+
+## When to book a team workshop
+
+- **Team away days and retreats:** a calm, creative session between meetings
+- **Onboarding:** help new colleagues connect in a relaxed setting
+- **Festival and end-of-year gatherings:** for example around Dashain, Tihar or the year end, as a thoughtful alternative to a standard party
+- **Wellbeing days and sustainability events:** an activity that supports both themes
+- **Client or partner events:** something memorable to share
+
+## How to plan one: a quick checklist
+
+- **Group size:** tell us how many people are coming and we will suggest a format that fits your team.
+- **Duration:** a typical team session runs 3 hours, the same as our Saturday workshops.
+- **Venue:** we host at Hotel Harmony Bistro, Jhamsikhel, Lalitpur. To ask about running a session at your office, message us on WhatsApp.
+- **Date and time:** book early for busy periods, especially around festivals.
+- **Budget:** our Saturday sessions are NPR 1,500 per person, including your plant, moss, soil and string, all tools, guidance and a printed care sheet. For a team session, message us on WhatsApp with your team size and date and we will set a price for your group.
+- **Anything we should know:** accessibility needs, dietary preferences if refreshments are included, and any goals you have for the day.
+
+## An honest note
+
+A creative workshop is a good way to give your team a calm, enjoyable break. It is not a replacement for proper workplace mental health support. Think of it as one part of a wider approach to looking after your people.
+
+## Frequently asked questions
+
+**Do our team members need any experience?**
+No. Everyone starts as a beginner, and we guide each step.
+
+**How many people can join?**
+Tell us your team size and we will suggest a format that fits. We arrange sessions for teams of different sizes.
+
+**Can you run the workshop at our office?**
+We host at Hotel Harmony Bistro, Jhamsikhel, Lalitpur. To ask about running a session at your office, message us on WhatsApp.
+
+**How long does it take?**
+A typical team session runs 3 hours.
+
+**What does it cost?**
+Our Saturday sessions are NPR 1,500 per person, including your plant, moss, soil and string, all tools, guidance and a printed care sheet. For a team session, message us on WhatsApp with your team size and date and we will set a price for your group.
+
+**Can we choose the workshop type?**
+Yes. We can recommend a format based on your team size and goals.
+
+**Is it suitable for a mixed team with different comfort levels?**
+Yes. There is no competition or performance, and people can take part at their own pace.
+
+## Planning something for your team?
+
+Tell us your team size, preferred date and what you want the day to achieve, and we will suggest a format that fits.
+
+**Request a quote:** [message us on WhatsApp](https://wa.me/9779847519689)
+
+**Contact:** info@mulinventure.com | +977 9847519689
+
+**Find us:** Mulin Venture studio, Lalitpur, Nepal
+
+Want to know more about the experience first? Read [what to expect at a plant art workshop](/blog/what-to-expect-plant-art-workshop-lalitpur) or [why we make kokedama and how plants support wellbeing](/blog/wellness-workshop-kathmandu-kokedama).
+
+Nurture through Nature.`,
+    category: 'Plant Art Workshops',
+    date: 'December 8, 2026',
+    readTime: '5 min read',
+    image: '/Group.JPG',
+    alt: 'A team holding their finished kokedama after a plant art workshop in Lalitpur',
+    author: 'Monica Neupane',
+  },
+  {
     slug: 'kokedama-care-guide',
     title: 'Kokedama Care Guide: Watering, Light & Moss Ball Health',
     excerpt:
