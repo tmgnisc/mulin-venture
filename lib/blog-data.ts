@@ -14,12 +14,12 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
   {
     slug: 'corporate-wellbeing-workshops-kathmandu',
-    title: 'Team Building with Plants: Corporate Wellbeing Workshops in Kathmandu',
+    title: 'Corporate Wellbeing Workshops in Kathmandu',
     excerpt:
-      'A plant workshop gives your team a calm, screen-free break in Kathmandu. How our corporate wellbeing sessions work, and how to plan one.',
+      'A plant workshop gives your team a calm, screen-free break in Kathmandu. See how our corporate sessions work and plan yours today.',
     content: `Most team-building activities have the same problem. They are either too forced or too loud, and by the next Monday nobody remembers them.
 
-A plant workshop works differently. Colleagues sit around a table, work with their hands and make something living. It is calm, creative and a little different from the usual away day.
+A [plant workshop](/services/plant-art-workshops) works differently. Colleagues sit around a table, work with their hands and make something living. It is calm, creative and a little different from the usual away day.
 
 This post explains how our corporate wellbeing workshops in Kathmandu Valley work, who they suit and how to plan one for your team.
 
@@ -37,7 +37,7 @@ It is low pressure. There is no competition, no scoring and no right answer. Peo
 
 It gives screens a rest. Pressing moss, shaping soil and working with natural materials keep hands busy and attention gentle. Many people find it a real break from the day.
 
-It leaves something behind. Everyone goes back to the office with a living plant they made themselves. It sits on a desk or window and carries a little of the day with it.
+It leaves something behind. Everyone goes back to the office with a living plant they made themselves. It sits on a desk or window and carries a little of the day with it. Read [how plants help in the office](/blog/how-plants-in-office-help) once it is back on a desk.
 
 It fits your values. If your company cares about sustainability, a workshop with natural materials and no plastic pots is an easy, visible way to show it.
 
@@ -116,7 +116,7 @@ Yes. There is no competition or performance, and people can take part at their o
 
 Tell us your team size, preferred date and what you want the day to achieve, and we will suggest a format that fits.
 
-**Request a quote:** [message us on WhatsApp](https://wa.me/9779847519689)
+**Request a quote:** [message us on WhatsApp](https://wa.me/9779847519689) or [book a consultation](/consultation)
 
 **Contact:** info@mulinventure.com | +977 9847519689
 
