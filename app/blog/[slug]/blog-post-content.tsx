@@ -1,5 +1,6 @@
 'use client'
 
+import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -13,7 +14,142 @@ import type { BlogPost } from '@/lib/blog-data'
 
 const SITE_URL = 'https://www.mulinventure.com'
 
+const authorPhotos: Record<string, string> = {
+  'Monica Neupane': '/Profile Founder.jpg',
+  'Sudip Pradhan': '/team-sudip-pradhan.jpg',
+}
+
 export function BlogPostContent({ post }: { post: BlogPost }) {
+  const [progress, setProgress] = useState(0)
+
+  useEffect(() => {
+    const onScroll = () => {
+      const el = document.documentElement
+      const total = el.scrollHeight - el.clientHeight
+      setProgress(total > 0 ? Math.min(100, (el.scrollTop / total) * 100) : 0)
+    }
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  const authorPhoto = authorPhotos[post.author]
+
+  const renderInline = (line: string, keyPrefix: string) => {
+    const regex = /\*\*([^*]+)\*\*|\[([^\]]+)\]\(([^)]+)\)/g
+    const parts: React.ReactNode[] = []
+    let lastIndex = 0
+    let match: RegExpExecArray | null
+    while ((match = regex.exec(line)) !== null) {
+      if (match.index > lastIndex) {
+        parts.push(line.slice(lastIndex, match.index))
+      }
+      if (match[1]) {
+        parts.push(
+          <strong key={`${keyPrefix}-bold-${match.index}`} className="font-semibold text-ink">
+            {match[1]}
+          </strong>
+        )
+      } else if (match[2]) {
+        const href = match[3]
+        const isExternal = /^https?:\/\//.test(href)
+        parts.push(
+          <a
+            key={`${keyPrefix}-link-${match.index}`}
+            href={href}
+            {...(isExternal ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+            className="text-sage underline hover:text-sage-dark transition-colors"
+          >
+            {match[2]}
+          </a>
+        )
+      }
+      lastIndex = match.index + match[0].length
+    }
+    if (lastIndex < line.length) {
+      parts.push(line.slice(lastIndex))
+    }
+    return parts.length > 0 ? parts : line
+  }
+
+  const contentBlocks: React.ReactNode[] = []
+  {
+    let listItems: string[] = []
+    let firstParagraph = true
+    const flushList = (key: string) => {
+      if (listItems.length === 0) return
+      const items = listItems
+      listItems = []
+      contentBlocks.push(
+        <ul key={key} className="my-6 list-disc space-y-2.5 pl-6 marker:text-sage">
+          {items.map((item, j) => (
+            <li key={j} className="font-sans text-[17px] leading-[1.8] text-ink-soft">
+              {renderInline(item, `li-${key}-${j}`)}
+            </li>
+          ))}
+        </ul>
+      )
+    }
+    post.content.split('\n').forEach((line, i) => {
+      if (line.startsWith('## ')) {
+        flushList(`ul-${i}`)
+        contentBlocks.push(
+          <h2 key={i} className="mb-5 mt-12 font-serif text-2xl leading-snug text-ink md:text-[1.75rem]">
+            {line.slice(3)}
+          </h2>
+        )
+        return
+      }
+      if (line.startsWith('**') && line.endsWith('**')) {
+        flushList(`ul-${i}`)
+        contentBlocks.push(
+          <p key={i} className="mb-2 mt-6 font-sans text-[17px] font-semibold text-ink">
+            {line.slice(2, -2)}
+          </p>
+        )
+        return
+      }
+      if (line.startsWith('- ')) {
+        listItems.push(line.slice(2))
+        return
+      }
+      if (line.trim() === '') {
+        flushList(`ul-${i}`)
+        return
+      }
+      const imageMatch = line.match(/^!\[([^\]]*)\]\(([^)]+)\)$/)
+      if (imageMatch) {
+        flushList(`ul-${i}`)
+        contentBlocks.push(
+          <figure key={i} className="my-8">
+            <div className="relative aspect-[16/10] overflow-hidden rounded-xl">
+              <Image src={imageMatch[2]} alt={imageMatch[1]} title={imageMatch[1]} fill className="object-cover" />
+            </div>
+            <figcaption className="mt-2 text-center font-sans text-xs text-ink-soft/60">
+              {imageMatch[1]}
+            </figcaption>
+          </figure>
+        )
+        return
+      }
+      flushList(`ul-${i}`)
+      const isFirst = firstParagraph
+      firstParagraph = false
+      contentBlocks.push(
+        <p
+          key={i}
+          className={`mb-6 font-sans text-[17px] leading-[1.8] text-ink-soft ${
+            isFirst
+              ? 'first-letter:float-left first-letter:mr-3 first-letter:font-serif first-letter:text-5xl first-letter:font-bold first-letter:leading-[0.85] first-letter:text-sage'
+              : ''
+          }`}
+        >
+          {renderInline(line, `p-${i}`)}
+        </p>
+      )
+    })
+    flushList('ul-end')
+  }
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -45,6 +181,10 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
 
   return (
     <>
+      <div
+        className="fixed left-0 top-0 z-[60] h-[3px] bg-sage"
+        style={{ width: `${progress}%` }}
+      />
       <Navigation />
       <main>
         <JsonLd data={articleSchema} />
@@ -122,89 +262,21 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
               } as React.CSSProperties}
             >
               <div className="flex items-center gap-3 pb-8 mb-8 border-b border-border-sage">
-                <div className="w-10 h-10 rounded-full bg-sage/20 flex items-center justify-center text-sage text-xs font-medium">
-                  M
-                </div>
+                {authorPhoto ? (
+                  <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full">
+                    <Image src={authorPhoto} alt={post.author} title={post.author} fill className="object-cover" />
+                  </div>
+                ) : (
+                  <div className="w-11 h-11 rounded-full bg-sage/20 flex items-center justify-center text-sage text-xs font-medium">
+                    {post.author.split(' ').map((n) => n[0]).join('')}
+                  </div>
+                )}
                 <div>
                   <p className="font-sans text-sm text-ink font-medium">{post.author}</p>
                   <p className="font-sans text-xs text-ink-soft/60">{post.date} · {post.readTime}</p>
                 </div>
               </div>
-              {post.content.split('\n').map((line, i) => {
-                if (line.startsWith('## ')) {
-                  return (
-                    <h2 key={i} className="font-serif text-ink text-xl md:text-2xl mt-10 mb-4 leading-snug">
-                      {line.slice(3)}
-                    </h2>
-                  )
-                }
-                if (line.startsWith('**') && line.endsWith('**')) {
-                  return (
-                    <p key={i} className="font-sans text-sm text-ink font-semibold mt-6 mb-2">
-                      {line.slice(2, -2)}
-                    </p>
-                  )
-                }
-                if (line.startsWith('- ')) {
-                  return (
-                    <li key={i} className="font-sans text-sm text-ink-soft leading-relaxed ml-4">
-                      {line.slice(2)}
-                    </li>
-                  )
-                }
-                if (line.trim() === '') return <div key={i} className="h-4" />
-                const imageMatch = line.match(/^!\[([^\]]*)\]\(([^)]+)\)$/)
-                if (imageMatch) {
-                  return (
-                    <figure key={i} className="my-8">
-                      <div className="relative aspect-[16/10] rounded-xl overflow-hidden">
-                        <Image src={imageMatch[2]} alt={imageMatch[1]} title={imageMatch[1]} fill className="object-cover" />
-                      </div>
-                      <figcaption className="mt-2 text-center font-sans text-xs text-ink-soft/60">
-                        {imageMatch[1]}
-                      </figcaption>
-                    </figure>
-                  )
-                }
-                const regex = /\*\*([^*]+)\*\*|\[([^\]]+)\]\(([^)]+)\)/g
-                const parts = []
-                let lastIndex = 0
-                let match
-                while ((match = regex.exec(line)) !== null) {
-                  if (match.index > lastIndex) {
-                    parts.push(line.slice(lastIndex, match.index))
-                  }
-                  if (match[1]) {
-                    parts.push(
-                      <strong key={`bold-${i}-${match.index}`} className="font-semibold text-ink">
-                        {match[1]}
-                      </strong>
-                    )
-                  } else if (match[2]) {
-                    const href = match[3]
-                    const isExternal = /^https?:\/\//.test(href)
-                    parts.push(
-                      <a
-                        key={`link-${i}-${match.index}`}
-                        href={href}
-                        {...(isExternal ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                        className="text-sage underline hover:text-sage-dark transition-colors"
-                      >
-                        {match[2]}
-                      </a>
-                    )
-                  }
-                  lastIndex = match.index + match[0].length
-                }
-                if (lastIndex < line.length) {
-                  parts.push(line.slice(lastIndex))
-                }
-                return (
-                  <p key={i} className="font-sans text-sm text-ink-soft leading-relaxed mb-4">
-                    {parts.length > 0 ? parts : line}
-                  </p>
-                )
-              })}
+              {contentBlocks}
             </motion.div>
 
             {/* Workshop CTA */}
@@ -254,7 +326,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
               >
                 Related Articles
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                 {relatedPosts.map((related) => (
                   <Link
                     key={related.slug}
