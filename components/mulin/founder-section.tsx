@@ -18,10 +18,10 @@ const journeyMilestones = [
     logo: '/achievement/IFRC.svg',
     logoAlt: 'IFRC logo',
     logoBox: 'h-14 w-[124px]',
-    year: '2024',
-    org: 'IFRC Limited Phase 1 Seed Fund',
+    year: 'Ongoing',
+    org: 'IFRC Limited Phase 2 Seed Fund',
     title: 'Seed Fund Recipient',
-    desc: 'Recognized as an IFRC Limited Phase 1 Seed Fund Recipient.',
+    desc: 'Recognized as an IFRC Limited Phase 2 Seed Fund Recipient.',
   },
 ]
 

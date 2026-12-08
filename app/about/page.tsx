@@ -265,7 +265,7 @@ export default function AboutPage() {
               Beyond its products and services, Mulin Venture fosters a deeper connection between people and the natural world, offering spaces and experiences that invite them to slow down, create, and reconnect with themselves amid the pace of urban life.
             </p>
             <p className="mt-4 max-w-3xl leading-relaxed text-[#3d5145]">
-              To date, the company has served more than 200 clients. We have been supported with a Phase 1 seed fund from Red Cross IFRC Limitless Academy and it is powered by a growing team of six full-time employees incorporating environment sciences, IT and architectural professionals alongside dedicated interns who contribute to project delivery, research, community engagement, and daily operations.
+              To date, the company has served more than 200 clients. We have been supported with a Phase 2 seed fund from Red Cross IFRC Limitless Academy and it is powered by a growing team of six full-time employees incorporating environment sciences, IT and architectural professionals alongside dedicated interns who contribute to project delivery, research, community engagement, and daily operations.
             </p>
           </motion.div>
 
