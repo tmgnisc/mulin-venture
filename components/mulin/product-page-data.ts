@@ -142,7 +142,7 @@ const productPages: Record<string, ProductPageContent> = {
       { title: 'Long-term connection', body: 'People engage more actively with nature through ongoing care.' },
     ],
     subcategories: [
-      { slug: 'kokedama', title: 'Kokedama', href: '/products/plant-art-products/kokedama', summary: 'Japanese moss ball art — handcrafted living sculptures wrapped in moss.' },
+      { slug: 'kokedama', title: 'Kokedama', href: '/products/plant-art-products/kokedama', summary: 'Japanese moss ball art, handcrafted living sculptures wrapped in moss.' },
     ],
   },
   'kokedama': {
@@ -150,11 +150,11 @@ const productPages: Record<string, ProductPageContent> = {
     eyebrow: 'Plant Art / Moss Ball Craft',
     title: 'Kokedama',
     summary:
-      'Japanese moss ball art — living plants wrapped in moss and bound with twine, crafted by hand as sculptural natural pieces for your space.',
+      'Japanese moss ball art, living plants wrapped in moss and bound with twine, crafted by hand as sculptural natural pieces for your space.',
     heroImage: '/kokedama-hero.png',
     heroAlt: 'Handcrafted kokedama moss ball with lush green foliage',
     heroNote:
-      'Kokedama is a signature format within our Plant Art category — each piece is handcrafted and ready to display.',
+      'Kokedama is a signature format within our Plant Art category, each piece is handcrafted and ready to display.',
     bodyImage: '/kokedamas.png',
     bodyAlt: 'Collection of handcrafted kokedama moss ball arrangements',
     accent: '#737F3C',
@@ -165,16 +165,16 @@ const productPages: Record<string, ProductPageContent> = {
     ],
     overviewTitle: 'What Kokedama offers',
     overviewBody:
-      'Kokedama is the Japanese art of wrapping a plant\'s root ball in moss and binding it with natural twine. It sits within our Plant Art line as one of the most accessible and expressive formats — no pot needed, just living form.',
+      'Kokedama is the Japanese art of wrapping a plant\'s root ball in moss and binding it with natural twine. It sits within our Plant Art line as one of the most accessible and expressive formats, no pot needed, just living form.',
     featuresTitle: 'Core highlights',
     features: [
       {
         title: 'Pot-free display',
-        body: 'Kokedama can be placed on a tray, suspended, or mounted — the moss ball is the vessel.',
+        body: 'Kokedama can be placed on a tray, suspended, or mounted, the moss ball is the vessel.',
       },
       {
         title: 'Low-maintenance living art',
-        body: 'Simply soak the ball when dry — no complicated care routines required.',
+        body: 'Simply soak the ball when dry, no complicated care routines required.',
       },
       {
         title: 'Handcrafted in Nepal',
@@ -299,7 +299,7 @@ const productPages: Record<string, ProductPageContent> = {
       items: [
         {
           title: 'Ignite passion and mindfulness',
-          body: 'At Mulin, we believe that nurturing biodiversity starts with seeing, noticing, and caring. Our Biodiversity Toolkit invites people to observe, document, and connect with the life around them — because when we pay attention, we begin to protect. Whether it\'s watching birds, tracking insects, or sketching plants, we encourage everyone to become a part of the landscape\'s story.',
+          body: 'At Mulin, we believe that nurturing biodiversity starts with seeing, noticing, and caring. Our Biodiversity Toolkit invites people to observe, document, and connect with the life around them, because when we pay attention, we begin to protect. Whether it\'s watching birds, tracking insects, or sketching plants, we encourage everyone to become a part of the landscape\'s story.',
           image: '/brand/toolkit-passion.jpg',
           alt: 'Excerpt from an initial design for Biodiversity Toolkit',
           caption: 'Excerpt from an initial design for Biodiversity Toolkit. Design by Swati Bhattarai.',
@@ -317,7 +317,7 @@ const productPages: Record<string, ProductPageContent> = {
         },
         {
           title: 'We Are Current and Activistic',
-          body: 'At Mulin, we don\'t see biodiversity as a passive idea — it\'s a living, urgent call to action. Our work is grounded in current environmental realities, and we design with a deep understanding of the crises and opportunities of our time — from habitat loss to climate change. We believe design is a tool for activism. Every plant we choose, every system we restore, is a step toward healing ecosystems.',
+          body: 'At Mulin, we don\'t see biodiversity as a passive idea, it\'s a living, urgent call to action. Our work is grounded in current environmental realities, and we design with a deep understanding of the crises and opportunities of our time, from habitat loss to climate change. We believe design is a tool for activism. Every plant we choose, every system we restore, is a step toward healing ecosystems.',
           image: '/brand/toolkit-activism.jpg',
           alt: 'Excerpt from an initial design for Biodiversity Toolkit',
           caption: 'Excerpt from an initial design for Biodiversity Toolkit. Design by Swati Bhattarai.',

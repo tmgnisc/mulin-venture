@@ -139,7 +139,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="block font-sans text-sm hover:text-gold transition-colors"
               >
-                Hotel Harmony Bistro, Jhamsikhel — View on map
+                Hotel Harmony Bistro, Jhamsikhel · View on map
               </a>
               <a
                 href="tel:+9779847519689"

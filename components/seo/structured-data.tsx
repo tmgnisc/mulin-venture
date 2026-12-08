@@ -107,7 +107,7 @@ export const testimonialsSchema = {
     {
       '@type': 'Review',
       reviewBody:
-        "The Monstera arrived in the most stunning matte white ceramic vessel — it's the statement piece our living room needed.",
+        "The Monstera arrived in the most stunning matte white ceramic vessel, it's the statement piece our living room needed.",
       author: { '@type': 'Person', name: 'Nischal Tamang' },
       reviewRating: { '@type': 'Rating', ratingValue: 5, bestRating: 5 },
     },

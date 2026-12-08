@@ -6,7 +6,7 @@ import { getServicePageContent } from '@/components/mulin/service-page-data'
 export const metadata: Metadata = {
   title: { absolute: 'Biophilic & Sustainable Building Design in Nepal | Mulin Venture' },
   description:
-    'Biophilic and sustainable building design in Nepal — nature-led material strategy, spatial planning, and plant integration. Request a free consultation today!',
+    'Biophilic and sustainable building design in Nepal, nature-led material strategy, spatial planning, and plant integration. Request a free consultation today!',
   alternates: { canonical: '/services/sustainable-building-design' },
 }
 

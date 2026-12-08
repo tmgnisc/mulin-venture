@@ -64,7 +64,7 @@
 //             </h2>
 //             <p className="font-sans font-light text-white/70 leading-relaxed mb-8">
 //               Design your perfect indoor plant from start to finish. Choose the species, vessel, 
-//               size, and finishing touches — we&apos;ll craft it by hand and deliver it to your door.
+//               size, and finishing touches - we&apos;ll craft it by hand and deliver it to your door.
 //             </p>
 //
 //             {/* Feature List */}

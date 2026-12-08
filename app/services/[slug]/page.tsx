@@ -18,7 +18,7 @@ export async function generateMetadata({
   const content = getServicePageContent(slug)
   if (!content) return {}
 
-  const cta = ' — Book a free consultation in Nepal today!'
+  const cta = '. Book a free consultation in Nepal today!'
   const desc = content.summary.length + cta.length > 155
     ? content.summary.slice(0, 140 - cta.length).replace(/\s+\S*$/, '') + cta
     : content.summary + cta

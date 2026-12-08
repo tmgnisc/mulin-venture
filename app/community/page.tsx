@@ -13,7 +13,7 @@ import { Button } from '@/components/ui/button'
 const programs = [
   {
     title: 'Plant Art Workshops',
-    text: 'Hands-on sessions where participants create living art — moss frames, terrariums, and botanical arrangements.',
+    text: 'Hands-on sessions where participants create living art, moss frames, terrariums, and botanical arrangements.',
     href: '/services/plant-art-workshops',
   },
   {
@@ -120,7 +120,7 @@ export default function CommunityPage() {
             </motion.h1>
 
             <motion.p variants={rise} className="mt-6 max-w-2xl text-base leading-relaxed text-[#ddebe0] md:text-lg">
-              We don&apos;t just design green spaces — we build greener communities. Every service you book helps fund plant art workshops, school greening projects, and urban biodiversity initiatives.
+              We don&apos;t just design green spaces. We build greener communities. Every service you book helps fund plant art workshops, school greening projects, and urban biodiversity initiatives.
             </motion.p>
 
             <motion.div variants={rise} className="mt-10 flex flex-wrap gap-4">

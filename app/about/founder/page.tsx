@@ -71,7 +71,7 @@ export default function FounderPage() {
             <motion.div variants={rise} className="relative h-[360px] overflow-hidden rounded-3xl border border-white/10 bg-white/5 md:h-[460px]">
               <Image
                 src="/Profile Founder.jpg"
-                alt="Monica Neupane — Founder of Mulin Venture"
+                alt="Monica Neupane, Founder of Mulin Venture"
                 fill
                 className="object-cover"
               />
@@ -123,7 +123,7 @@ export default function FounderPage() {
               <div className="absolute bottom-0 left-0 right-0 p-6">
                 <p className="text-[11px] uppercase tracking-[0.18em] text-white/75">VISION IN ACTION</p>
                 <p className="mt-2 max-w-sm text-sm leading-relaxed text-white/85">
-                  Every project we build weaves nature into architecture — improving air, mood, and biodiversity.
+                  Every project we build weaves nature into architecture, improving air, mood, and biodiversity.
                 </p>
               </div>
             </motion.div>

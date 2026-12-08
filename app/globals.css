@@ -5,16 +5,16 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* MULIN Brand Palette — per Brand & Identity Guidelines */
+  /* MULIN Brand Palette - per Brand & Identity Guidelines */
   /* Legacy token names kept, values remapped to brand colors */
   --cream: #FFFFFF;                /* white base, per brand book layouts */
-  --cream-dark: #E5ECFF;           /* Sky Blue — light surface */
+  --cream-dark: #E5ECFF;           /* Sky Blue - light surface */
   --ink: #000000;                  /* Black */
   --ink-soft: #454C23;             /* Dark Moss for muted text */
-  --sage: #737F3C;                 /* Light Moss — primary */
+  --sage: #737F3C;                 /* Light Moss - primary */
   --sage-dark: #454C23;            /* Dark Moss */
-  --moss: #454C23;                 /* Dark Moss — dark sections */
-  --gold: #FFBE71;                 /* Sun Orange — accent */
+  --moss: #454C23;                 /* Dark Moss - dark sections */
+  --gold: #FFBE71;                 /* Sun Orange - accent */
   --gold-light: #FFE871;           /* Sun Yellow */
   --white: #FFFFFF;
   --border-sage: rgba(115,127,60,0.3);

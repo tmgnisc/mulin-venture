@@ -33,19 +33,19 @@ const team = [
     name: 'Nischal Tamang',
     role: 'CTO',
     image: '/team-nischal-tamang.jpg',
-    alt: 'Nischal Tamang — CTO',
+    alt: 'Nischal Tamang, CTO',
   },
   {
     name: 'Aneel Magar',
     role: 'Manager',
     image: '/team-aneel-magar-full.jpg',
-    alt: 'Aneel Magar — Manager',
+    alt: 'Aneel Magar, Manager',
   },
   {
     name: 'Saurav Shrestha',
     role: 'Software Engineer',
     image: '/team-saurav-shrestha.png',
-    alt: 'Saurav Shrestha — Software Engineer',
+    alt: 'Saurav Shrestha, Software Engineer',
   },
 ]
 
@@ -54,19 +54,19 @@ const formerTeam = [
     name: 'Aiska Karki',
     role: 'Social Media Intern',
     image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=400&q=80',
-    alt: 'Aiska Karki — Social Media Intern',
+    alt: 'Aiska Karki, Social Media Intern',
   },
   {
     name: 'Sudip Pradhan',
     role: 'Software Engineer',
     image: '/team-sudip-pradhan.jpg',
-    alt: 'Sudip Pradhan — Software Engineer',
+    alt: 'Sudip Pradhan, Software Engineer',
   },
 ]
 
 const testimonials = [
   {
-    quote: 'The Monstera arrived in the most stunning matte white ceramic vessel — it\'s the statement piece our living room needed.',
+    quote: 'The Monstera arrived in the most stunning matte white ceramic vessel, it\'s the statement piece our living room needed.',
     author: 'Nischal Tamang',
   },
   {
@@ -144,7 +144,7 @@ export default function AboutPage() {
             <motion.div variants={rise} className="relative h-[360px] overflow-hidden rounded-3xl border border-white/10 bg-white/5 md:h-[460px]">
               <Image
                 src="/Tippy and kokedama.JPG"
-                alt="Tippy and kokedama — Mulin Venture products"
+                alt="Tippy and kokedama, Mulin Venture products"
                 fill
                 className="object-cover"
               />
@@ -169,7 +169,7 @@ export default function AboutPage() {
               <div className="mt-8 border-l border-[#d1ddd3] pl-5">
                 <p className="text-xs uppercase tracking-[0.16em] text-[#737F3C]">Our Mission</p>
                 <p className="mt-2 text-base leading-relaxed text-[#454C23]">
-                  To integrate nature into every built space — through biophilic design, green infrastructure, and education that empowers lasting change.
+                  To integrate nature into every built space, through biophilic design, green infrastructure, and education that empowers lasting change.
                 </p>
               </div>
 
@@ -211,7 +211,7 @@ export default function AboutPage() {
                 <div className="rounded-[24px] border border-[#d8e2d7] bg-[#f7faf6] p-6">
                   <p className="text-xs uppercase tracking-[0.16em] text-[#737F3C]">What we believe</p>
                   <p className="mt-3 text-sm leading-relaxed text-[#355043]">
-                    Great design restores — it brings life, colour, and ecology back into the places we inhabit.
+                    Great design restores, it brings life, colour, and ecology back into the places we inhabit.
                   </p>
                 </div>
               </div>

@@ -16,7 +16,7 @@ const articles = [
       'Smart Multi-Pot Irrigation System: ESP32-Controlled, Rotary-Valve Watering (No Soil Sensors)',
     tag: 'Smart Irrigation & Technology',
     summary:
-      'Most home watering systems treat every plant the same way — one schedule, one zone, no exceptions. This project solves that problem using a single pump, a rotating valve, and an ESP32 controller controlled from a phone app — with no soil sensors involved.',
+      'Most home watering systems treat every plant the same way: one schedule, one zone, no exceptions. This project solves that problem using a single pump, a rotating valve, and an ESP32 controller controlled from a phone app, with no soil sensors involved.',
   },
 ]
 

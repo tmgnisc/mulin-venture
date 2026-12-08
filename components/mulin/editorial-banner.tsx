@@ -55,7 +55,7 @@ export function EditorialBanner() {
           Nature Restores Cities.
         </p>
         <p className="font-sans text-sm text-white/60 mt-8 tracking-wide">
-          — Addressing air quality, biodiversity loss, and climate impact through biophilic design
+          Addressing air quality, biodiversity loss, and climate impact through biophilic design
         </p>
         <a
           href="#mission"

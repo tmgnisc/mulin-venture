@@ -48,7 +48,7 @@ export function FounderSection() {
               <div className="relative w-[320px] h-[420px] md:w-[380px] md:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src="/Profile Founder.jpg"
-                  alt="Monica — Founder"
+                  alt="Monica, Founder"
                   fill
                   className="object-cover object-center"
                   sizes="(max-width: 768px) 320px, 380px"

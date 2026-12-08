@@ -111,7 +111,7 @@ export function WorkshopSection() {
                 <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
               </a>
               <span className="font-sans text-xs text-ink-soft">
-                Seats are limited — reserve yours early.
+                Seats are limited, reserve yours early.
               </span>
               <Link
                 href="/blog/wellness-workshop-kathmandu-kokedama"

@@ -20,12 +20,12 @@ import { JsonLd, faqSchema, testimonialsSchema } from '@/components/seo/structur
 export const metadata: Metadata = {
   title: { absolute: 'Mulin Venture | Biophilic Design & Green Spaces in Nepal' },
   description:
-    'Biophilic design studio in Kathmandu, Nepal — green roofs, living walls, landscape greening and plant art workshops. Book a free consultation!',
+    'Biophilic design studio in Kathmandu, Nepal, green roofs, living walls, landscape greening and plant art workshops. Book a free consultation!',
   alternates: { canonical: '/' },
   openGraph: {
     title: 'Mulin Venture | Biophilic Design & Green Spaces in Nepal',
     description:
-      'Mulin Venture — biophilic design studio in Kathmandu, Nepal. Green roofs, living walls, landscape greening, plant art workshops, and garden maintenance.',
+      'Mulin Venture, biophilic design studio in Kathmandu, Nepal. Green roofs, living walls, landscape greening, plant art workshops, and garden maintenance.',
     url: 'https://www.mulinventure.com',
     siteName: 'Mulin Venture',
     type: 'website',
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Mulin Venture | Biophilic Design & Green Spaces in Nepal',
     description:
-      'Mulin Venture — biophilic design studio in Kathmandu, Nepal. Green roofs, living walls, landscape greening, plant art workshops, and garden maintenance.',
+      'Mulin Venture, biophilic design studio in Kathmandu, Nepal. Green roofs, living walls, landscape greening, plant art workshops, and garden maintenance.',
     images: ['/logo-mulin.png'],
   },
 }

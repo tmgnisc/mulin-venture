@@ -1,6 +1,6 @@
 # Mulin Venture
 
-Website for **Mulin Venture** — a biophilic design studio in Lalitpur, Nepal. Green roofs, living walls, landscape and rooftop greening, plant art workshops, garden maintenance, and green building rating.
+Website for **Mulin Venture**, a biophilic design studio in Lalitpur, Nepal. Green roofs, living walls, landscape and rooftop greening, plant art workshops, garden maintenance, and green building rating.
 
 Live site: https://www.mulinventure.com
 
@@ -29,12 +29,12 @@ npm run lint
 
 ## Deploy
 
-Vercel Git integration — every merge to `main` deploys automatically to production.
+Vercel Git integration, every merge to `main` deploys automatically to production.
 
 ## Structure
 
-- `app/` — routes: home, about (+ founder), services (+ detail pages), products, blog, community, consultation, research
-- `components/mulin/` — page sections and templates; service/product content lives in `service-page-data.ts` and `product-page-data.ts`
-- `lib/blog-data.ts` — blog posts (hardcoded, no CMS)
-- `lib/whatsapp.ts` — WhatsApp number and link helpers
-- `public/` — photos and brand assets
+- `app/`: routes: home, about (+ founder), services (+ detail pages), products, blog, community, consultation, research
+- `components/mulin/`: page sections and templates; service/product content lives in `service-page-data.ts` and `product-page-data.ts`
+- `lib/blog-data.ts`: blog posts (hardcoded, no CMS)
+- `lib/whatsapp.ts`: WhatsApp number and link helpers
+- `public/`: photos and brand assets

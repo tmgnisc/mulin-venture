@@ -6,7 +6,7 @@ import { QuoteMark, StarIcon, ArrowRight } from './svg-assets'
 const testimonials = [
   {
     id: 1,
-    quote: 'The Monstera arrived in the most stunning matte white ceramic vessel — it\'s the statement piece our living room needed.',
+    quote: 'The Monstera arrived in the most stunning matte white ceramic vessel, it\'s the statement piece our living room needed.',
     author: 'Nischal Tamang',
     rating: 5,
   },
@@ -124,7 +124,7 @@ export function TestimonialsSection() {
                 {/* Attribution */}
                 <div className="relative z-10">
                   <p className="font-sans text-sm text-ink-soft">
-                    — {testimonial.author}
+                    {testimonial.author}
                   </p>
                 </div>
               </div>

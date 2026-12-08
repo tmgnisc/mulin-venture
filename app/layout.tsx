@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: '%s | Mulin Venture',
   },
   description:
-    'Biophilic design studio in Kathmandu — green roofs, living walls, plant art, and sustainable landscapes. Book a free consultation!',
+    'Biophilic design studio in Kathmandu, green roofs, living walls, plant art, and sustainable landscapes. Book a free consultation!',
   keywords: ['biophilic design Nepal', 'green roof Kathmandu', 'living walls Nepal', 'landscape design Nepal', 'plant art workshop Kathmandu', 'sustainable building design Nepal', 'moss walls Nepal', 'biodiversity toolkit', 'Mulin Venture'],
   authors: [{ name: 'Mulin Venture', url: 'https://www.mulinventure.com' }],
   other: { publisher: 'Nirvix Technology' },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Mulin Venture | Biophilic Design Studio in Nepal',
-    description: 'Biophilic design, green roofs, living walls, plant art, and sustainable landscapes in Nepal — rooted in science, biodiversity, and community.',
+    description: 'Biophilic design, green roofs, living walls, plant art, and sustainable landscapes in Nepal, rooted in science, biodiversity, and community.',
     type: 'website',
     locale: 'en_US',
     siteName: 'Mulin Venture',
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Mulin Venture | Biophilic Design Studio in Nepal',
-    description: 'Biophilic design, green roofs, living walls, plant art, and sustainable landscapes in Nepal — rooted in science, biodiversity, and community.',
+    description: 'Biophilic design, green roofs, living walls, plant art, and sustainable landscapes in Nepal, rooted in science, biodiversity, and community.',
     images: ['/logo-mulin.png'],
   },
 }

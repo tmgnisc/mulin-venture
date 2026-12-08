@@ -28,15 +28,15 @@ export async function generateMetadata({
 
   const descMap: Record<string, string> = {
     'plant-art-products':
-      'Handcrafted plant art in Nepal — living walls, sculptures, and installations. Includes Kokedama. Order from Mulin Venture today!',
+      'Handcrafted plant art in Nepal, living walls, sculptures, and installations. Includes Kokedama. Order from Mulin Venture today!',
     'kokedama':
-      'Kokedama moss ball art in Nepal — handcrafted living sculptures wrapped in moss and twine, perfect for home or office. Order from Mulin Venture today!',
+      'Kokedama moss ball art in Nepal, handcrafted living sculptures wrapped in moss and twine, perfect for home or office. Order from Mulin Venture today!',
     'moss-walls-living-walls':
       'Moss and living wall systems in Nepal for indoor and outdoor spaces with strong visual and acoustic benefits. Contact us today!',
     'biodiversity-toolkit':
-      'Biodiversity toolkit in Nepal — native guides, planting resources, and community learning materials. Includes Tippy. Get yours today!',
+      'Biodiversity toolkit in Nepal, native guides, planting resources, and community learning materials. Includes Tippy. Get yours today!',
     'tippy':
-      'Tippy biodiversity tool in Nepal — a child-friendly kit for learning native plants, planting, and hands-on nature care. Order from Mulin Venture today!',
+      'Tippy biodiversity tool in Nepal, a child-friendly kit for learning native plants, planting, and hands-on nature care. Order from Mulin Venture today!',
   }
 
   const path = slugArr.join('/')
@@ -53,7 +53,7 @@ export async function generateMetadata({
     title: { absolute: title },
     description:
       descMap[titleSlug] ??
-      `${content.summary} Available in Nepal from Mulin Venture — contact us today!`,
+      `${content.summary} Available in Nepal from Mulin Venture. Contact us today!`,
     alternates: { canonical: `/products/${path}` },
     openGraph: {
       title,

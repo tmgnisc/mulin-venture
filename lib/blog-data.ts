@@ -361,7 +361,7 @@ Three hours, with a slow, unhurried pace.
 NPR 1,500 per person, covering your plant, moss, soil and string, all tools, guidance and a printed care sheet.
 
 **Can I bring a friend, family or my team?**
-Yes. Friends and family are welcome at any session, and we run group and corporate sessions for teams — [message us on WhatsApp](https://wa.me/9779847519689) and we will set a date.
+Yes. Friends and family are welcome at any session, and we run group and corporate sessions for teams, [message us on WhatsApp](https://wa.me/9779847519689) and we will set a date.
 
 **Where exactly is the studio?**
 Hotel Harmony Bistro, Jhamsikhel, Lalitpur, easily reached from Kathmandu. [View on Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel+Harmony+Bistro+Jhamsikhel+Lalitpur)
@@ -468,7 +468,7 @@ Three hours, with a slow, unhurried pace.
 NPR 1,500 per person, covering your plant, moss, soil and string, all tools, guidance and a printed care sheet.
 
 **Can I bring a friend, family or my team?**
-Yes. Friends and family are welcome at any session, and we run group and corporate sessions for teams — [message us on WhatsApp](https://wa.me/9779847519689) and we will set a date.
+Yes. Friends and family are welcome at any session, and we run group and corporate sessions for teams, [message us on WhatsApp](https://wa.me/9779847519689) and we will set a date.
 
 **Where exactly is the studio?**
 Hotel Harmony Bistro, Jhamsikhel, Lalitpur, easily reached from Kathmandu. [View on Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel+Harmony+Bistro+Jhamsikhel+Lalitpur)
@@ -497,7 +497,7 @@ Nurture through Nature.`,
     slug: 'kokedama-workshop-kathmandu',
     title: 'Kokedama Workshop Kathmandu: A Calm, Sustainable Escape',
     excerpt:
-      'The kokedama workshop Kathmandu city dwellers book for a calm, plant-filled afternoon — no garden or experience needed. Book your Saturday spot!',
+      'The kokedama workshop Kathmandu city dwellers book for a calm, plant-filled afternoon, no garden or experience needed. Book your Saturday spot!',
     content: `Kathmandu runs on noise, dust, traffic and screens. If you live in the city, you probably know the feeling of wanting to be near something green and quiet, without having to leave town for it.
 
 Our mental wellbeing workshop in Kathmandu Valley was designed with exactly that person in mind. It is a hands-on kokedama session in Lalitpur: a fun, sustainable way to slow down, calm your mind and spend a few hours close to nature.
@@ -564,7 +564,7 @@ Yes. There is no right or wrong result, and we guide you through every step. Com
 Absolutely. Many people join on their own for a quiet afternoon, and it's easy to meet others if you'd like to.
 
 **Is it suitable for friends, families or teams?**
-Yes. Friends and family are welcome at any session, and we arrange group and corporate sessions for teams — [message us on WhatsApp](https://wa.me/9779847519689) and we will set a date.
+Yes. Friends and family are welcome at any session, and we arrange group and corporate sessions for teams, [message us on WhatsApp](https://wa.me/9779847519689) and we will set a date.
 
 **How long does it take and what does it cost?**
 Three hours, NPR 1,500 per person. Your plant, moss, soil and string, all tools, guidance and a printed care sheet are included.
@@ -597,17 +597,17 @@ Nurture through Nature.`,
     title: 'Kokedama Workshop Nepal: Why We Make Potless Plant Art',
     excerpt:
       'See how our kokedama workshop Nepal skips the pot: a 99% biodegradable, plastic-free session in Lalitpur. Book your Saturday spot!',
-    content: `When we chose kokedama as the heart of our community workshops, it wasn't just because moss balls are beautiful — though they are. It's because a kokedama makes an argument before anyone says a word.
+    content: `When we chose kokedama as the heart of our community workshops, it wasn't just because moss balls are beautiful, though they are. It's because a kokedama makes an argument before anyone says a word.
 
 That is the argument the kokedama workshop Nepal gathers around every Saturday. There's no pot. No plastic tray underneath, no glazed ceramic imported from somewhere far away. Just moss, soil, and root, held together by nothing but their own structure.
 
-That absence is the whole point. We wanted people to walk in holding a plant that asks a quiet question: what if the thing we thought was essential — the pot — never was?
+That absence is the whole point. We wanted people to walk in holding a plant that asks a quiet question: what if the thing we thought was essential, the pot, never was?
 
 That's the symbol we build the whole workshop around: sustainability is not a hassle. It's a choice, and the first choice is often smaller than people expect.
 
 ## A 99% bio workshop, on purpose
 
-We didn't set out to make a "green" workshop and call it a day. We built this one to be about 99% biodegradable — the moss, the thread, the soil, the packaging you take it home in. Every material in the room had to earn its place by answering one question: does this return to the earth, or does it outlive the person who used it?
+We didn't set out to make a "green" workshop and call it a day. We built this one to be about 99% biodegradable: the moss, the thread, the soil, the packaging you take it home in. Every material in the room had to earn its place by answering one question: does this return to the earth, or does it outlive the person who used it?
 
 ![Moss, soil and string laid out for a potless plant art session in Lalitpur](/plantartworkshop.jpg)
 
@@ -617,13 +617,13 @@ This is what a sustainable art workshop in the Kathmandu Valley looks like when 
 
 ## One item at a time
 
-We're not asking anyone to overhaul their life in an afternoon. That's not how sustainable habits actually take root — no pun intended. What we're asking is smaller, and because it's smaller, it's actually possible:
+We're not asking anyone to overhaul their life in an afternoon. That's not how sustainable habits actually take root, no pun intended. What we're asking is smaller, and because it's smaller, it's actually possible:
 
 **Why not try avoiding just one plastic item today?**
 
 Not every item. Not forever, starting now, with willpower as your only resource. Just one. The plastic wrap on your lunch. The straw you didn't need. The bag you could've skipped. One swap, repeated, is how a potless moss ball becomes a potless kitchen, becomes a different way of moving through the world.
 
-That's what we're nurturing — not perfection, just the next right-sized step.
+That's what we're nurturing, not perfection, just the next right-sized step.
 
 ## Join our next kokedama workshop in Nepal
 
@@ -633,11 +633,11 @@ You don't need a forest, a garden or a spare weekend. You need a table, a handfu
 
 **Includes:** your plant, moss, soil and string, all tools, guidance and a printed care sheet.
 
-**Workshop location:** Hotel Harmony Bistro, Jhamsikhel, Lalitpur — where our plant workshop in Lalitpur runs every Saturday. [View on Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel+Harmony+Bistro+Jhamsikhel+Lalitpur)
+**Workshop location:** Hotel Harmony Bistro, Jhamsikhel, Lalitpur, where our plant workshop in Lalitpur runs every Saturday. [View on Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel+Harmony+Bistro+Jhamsikhel+Lalitpur)
 
 **Book your spot:** [Register on our workshop form](https://docs.google.com/forms/d/e/1FAIpQLScm-Yxm_SAbAaLwAcw_qrb2XZHwlxdkGdFF_jJlu_AXdD4HJA/viewform), or message us on [WhatsApp](https://wa.me/9779847519689) at +977 984-7519689.
 
-This is part two of our workshop series. Part one: [Eco Friendly Workshop Kathmandu: Kokedama & Wellbeing](/blog/wellness-workshop-kathmandu-kokedama) — how being close to plants supports mental wellbeing, and why nature wellbeing in Kathmandu starts with something as small as a moss ball. Part three: [Who is our kokedama workshop for?](/blog/kokedama-workshop-kathmandu).
+This is part two of our workshop series. Part one: [Eco Friendly Workshop Kathmandu: Kokedama & Wellbeing](/blog/wellness-workshop-kathmandu-kokedama), how being close to plants supports mental wellbeing, and why nature wellbeing in Kathmandu starts with something as small as a moss ball. Part three: [Who is our kokedama workshop for?](/blog/kokedama-workshop-kathmandu).
 
 Nurture through Nature.`,
     category: 'Plant Art Workshops',
@@ -744,7 +744,7 @@ You don't need a forest to feel the benefits of nature. Sometimes it starts with
 
 Planning a team, school or organisation session? See our [plant art workshops](/services/plant-art-workshops) page.
 
-Part two of this series: [Why kokedama? Why potless?](/blog/kokedama-workshop-nepal) — the case for a plant that needs no pot.
+Part two of this series: [Why kokedama? Why potless?](/blog/kokedama-workshop-nepal), the case for a plant that needs no pot.
 
 Nurture through Nature.`,
     category: 'Plant Art Workshops',

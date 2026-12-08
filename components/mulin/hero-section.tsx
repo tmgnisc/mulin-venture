@@ -122,7 +122,7 @@ export function HeroSection() {
     const playPromise = video.play()
     if (playPromise !== undefined) {
       playPromise.catch(() => {
-        /* autoplay blocked — image remains visible */
+        /* autoplay blocked - image remains visible */
       })
     }
   }, [videoDelayPassed, videoReady])
@@ -141,7 +141,7 @@ export function HeroSection() {
         className="absolute will-change-transform"
         style={{ top: '-20%', bottom: '-20%', left: 0, right: 0 }}
       >
-        {/* Fallback image — always visible until video loads */}
+        {/* Fallback image - always visible until video loads */}
         <img
           src={HERO_IMG}
           alt="Lush botanical indoor installation with tropical plants and foliage"
@@ -150,7 +150,7 @@ export function HeroSection() {
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
 
-        {/* Background video — fades in over the image when ready */}
+        {/* Background video - fades in over the image when ready */}
         <video
           ref={videoRef}
           className={`absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-[1400ms] ${showVideo ? 'opacity-100' : 'opacity-0'
@@ -182,7 +182,7 @@ export function HeroSection() {
         }}
       />
 
-      {/* ── Layer 2: Mid-depth leaf — left ─────────────── */}
+      {/* ── Layer 2: Mid-depth leaf - left ─────────────── */}
       {/* <div */}
       {/*   ref={leafMidLeftRef} */}
       {/*   className="absolute -left-20 bottom-[-5%] z-[2] pointer-events-none will-change-transform" */}
@@ -191,7 +191,7 @@ export function HeroSection() {
       {/*   <MonsteraLeaf className="w-80 h-[440px] text-sage" /> */}
       {/* </div> */}
       {/**/}
-      {/* {/* ── Layer 2: Mid-depth leaf cluster — right top ── */}
+      {/* {/* ── Layer 2: Mid-depth leaf cluster - right top ── */}
       {/* <div */}
       {/*   ref={leafMidRightRef} */}
       {/*   className="absolute -right-10 top-[-2%] z-[2] pointer-events-none will-change-transform" */}
@@ -259,7 +259,7 @@ export function HeroSection() {
       </div>
 
       {/* ── Layer 6: Foreground leaves (parallax fastest) ─ */}
-      {/* Bottom-right — largest, closest to viewer */}
+      {/* Bottom-right - largest, closest to viewer */}
       {/* <div */}
       {/*   ref={leafFrontRightRef} */}
       {/*   className="pointer-events-none absolute -right-20 -bottom-24 z-[15] will-change-transform sm:-right-14 sm:-bottom-16" */}
@@ -267,7 +267,7 @@ export function HeroSection() {
       {/* > */}
       {/*   <MonsteraLeaf className="h-[300px] w-[220px] text-sage-dark sm:h-[480px] sm:w-[340px]" /> */}
       {/* </div> */}
-      {/* {/* Bottom-left — tropical frond */}
+      {/* {/* Bottom-left - tropical frond */}
       {/* <div */}
       {/*   ref={leafFrontLeftRef} */}
       {/*   className="pointer-events-none absolute -bottom-16 -left-16 z-[15] will-change-transform sm:-bottom-10 sm:-left-10" */}
