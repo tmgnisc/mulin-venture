@@ -216,7 +216,7 @@ export function Footer() {
       {/* Giant wordmark */}
       <div aria-hidden="true" className="pointer-events-none select-none overflow-hidden">
         <p
-          className="-mb-[0.32em] mt-14 text-center font-serif font-bold leading-none tracking-[0.04em] text-white/[0.07]"
+          className="mt-10 pb-2 text-center font-serif font-bold leading-none tracking-[0.04em] text-white/[0.09]"
           style={{ fontSize: 'clamp(3.5rem, 13vw, 10rem)' }}
         >
           Mulin Venture
@@ -227,7 +227,7 @@ export function Footer() {
       <div className="relative border-t border-white/10">
         <div className="max-w-[1320px] mx-auto px-[clamp(20px,5vw,80px)] py-6">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
-            <p className="text-center sm:text-left font-sans text-xs text-white/40">
+            <p className="text-center sm:text-left font-sans text-xs text-white/55">
               © 2026 Mulin Venture. All rights reserved.
               <span className="mx-2">|</span>
               Developed by <a href="https://nirvixtech.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">Nirvix Technology</a>
@@ -235,7 +235,7 @@ export function Footer() {
             <button
               type="button"
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-              className="font-sans text-xs text-white/60 hover:text-gold transition-colors"
+              className="font-sans text-xs text-white/75 hover:text-gold transition-colors"
             >
               Back to top ↑
             </button>
