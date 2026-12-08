@@ -30,7 +30,7 @@ const services = [
     eyebrow: 'Assessment / Advisory',
     tone: 'image',
     layout: 'md:col-span-4 min-h-[280px]',
-    image: '/brand/lifecycle-assessment.jpg',
+    image: '/brand/green-building-rating.jpg',
     summary:
       'A structured assessment and advisory service that measures the environmental performance of interior and exterior spaces. We help clients understand their carbon footprint, biodiversity impact, and nature-based solution potential and how to improve each one.',
   },
@@ -115,8 +115,8 @@ export function BentoServices() {
                   />
                   <div className={`absolute inset-0 ${
                     service.slug === 'biophilic-design'
-                      ? 'bg-linear-to-t from-[#0f170d]/90 via-[#1c2a17]/62 to-[#1c2a17]/45'
-                      : 'bg-linear-to-t from-[#1d2818]/92 via-[#1d2818]/45 to-transparent'
+                      ? 'bg-linear-to-t from-[#0f170d]/95 via-[#1c2a17]/78 to-[#1c2a17]/62'
+                      : 'bg-linear-to-t from-[#1d2818]/95 via-[#1d2818]/72 to-[#1d2818]/60'
                   }`} />
                 </>
               )}
@@ -126,13 +126,13 @@ export function BentoServices() {
               <div className="relative z-10 flex h-full flex-col">
                 <div className="flex items-center justify-between">
                   <span className={`text-[10px] uppercase tracking-[0.3em] font-sans ${
-                    service.tone === 'dark' || service.tone === 'image' ? 'text-white/55' : 'text-sage/55'
+                    service.tone === 'dark' || service.tone === 'image' ? 'text-white/80' : 'text-sage/55'
                   }`}>
                     {service.eyebrow}
                   </span>
                   <span className={`rounded-full px-3 py-1 text-[10px] uppercase tracking-[0.2em] ${
                     service.tone === 'dark' || service.tone === 'image'
-                      ? 'border border-white/20 text-white/75'
+                      ? 'border border-white/20 text-white/85'
                       : 'border border-sage/20 text-sage-dark'
                   }`}>
                     {String(index + 1).padStart(2, '0')}
@@ -142,7 +142,7 @@ export function BentoServices() {
                 <h3 className={`mt-5 font-serif leading-[1.05] ${
                   index === 0 ? 'text-[clamp(2rem,3vw,2.9rem)]' : 'text-[clamp(1.45rem,2vw,2rem)]'
                 } ${
-                  service.tone === 'dark' || service.tone === 'image' ? 'text-white' : 'text-ink'
+                  service.tone === 'dark' || service.tone === 'image' ? 'text-white [text-shadow:0_1px_14px_rgba(10,20,10,0.5)]' : 'text-ink'
                 }`}>
                   {service.title}
                 </h3>
@@ -151,7 +151,7 @@ export function BentoServices() {
                   service.tone === 'dark'
                     ? 'text-white/72'
                     : service.tone === 'image'
-                    ? 'text-white/80'
+                    ? 'text-white/90 [text-shadow:0_1px_10px_rgba(10,20,10,0.5)]'
                     : 'text-ink-soft'
                 }`}>
                   {service.summary}
