@@ -34,6 +34,19 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
   }, [])
 
   const authorPhoto = authorPhotos[post.author]
+  const [copied, setCopied] = useState(false)
+  const postUrl = `${SITE_URL}/blog/${post.slug}`
+  const shareText = encodeURIComponent(`${post.title} ${postUrl}`)
+
+  const copyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(postUrl)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    } catch {
+      /* clipboard unavailable */
+    }
+  }
 
   const renderInline = (line: string, keyPrefix: string) => {
     const regex = /\*\*([^*]+)\*\*|\[([^\]]+)\]\(([^)]+)\)/g
@@ -73,9 +86,29 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
   }
 
   const contentBlocks: React.ReactNode[] = []
+  const tocHeadings: { id: string; text: string }[] = []
   {
     let listItems: string[] = []
     let firstParagraph = true
+    let inFaq = false
+    let pendingQuestion: string | null = null
+    let pendingAnswers: React.ReactNode[] = []
+    const flushFaq = (key: string) => {
+      if (!pendingQuestion) return
+      const question = pendingQuestion
+      const answers = pendingAnswers
+      pendingQuestion = null
+      pendingAnswers = []
+      contentBlocks.push(
+        <details key={key} className="group mb-3 rounded-xl border border-border-sage bg-white/60 px-5 py-4">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-sans text-[17px] font-semibold text-ink">
+            {question}
+            <span className="shrink-0 text-xl leading-none text-sage transition-transform duration-300 group-open:rotate-45">+</span>
+          </summary>
+          <div className="pt-3">{answers}</div>
+        </details>
+      )
+    }
     const flushList = (key: string) => {
       if (listItems.length === 0) return
       const items = listItems
@@ -93,15 +126,28 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
     post.content.split('\n').forEach((line, i) => {
       if (line.startsWith('## ')) {
         flushList(`ul-${i}`)
+        flushFaq(`faq-${i}`)
+        const headingText = line.slice(3)
+        const headingId = headingText
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, '-')
+          .replace(/^-+|-+$/g, '')
+        tocHeadings.push({ id: headingId, text: headingText })
+        inFaq = headingText === 'Frequently asked questions'
         contentBlocks.push(
-          <h2 key={i} className="mb-5 mt-12 font-serif text-2xl leading-snug text-ink md:text-[1.75rem]">
-            {line.slice(3)}
+          <h2 key={i} id={headingId} className="mb-5 mt-12 scroll-mt-28 font-serif text-2xl leading-snug text-ink md:text-[1.75rem]">
+            {headingText}
           </h2>
         )
         return
       }
       if (line.startsWith('**') && line.endsWith('**')) {
         flushList(`ul-${i}`)
+        if (inFaq) {
+          flushFaq(`faq-${i}`)
+          pendingQuestion = line.slice(2, -2)
+          return
+        }
         contentBlocks.push(
           <p key={i} className="mb-2 mt-6 font-sans text-[17px] font-semibold text-ink">
             {line.slice(2, -2)}
@@ -115,14 +161,16 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
       }
       if (line.trim() === '') {
         flushList(`ul-${i}`)
+        flushFaq(`faq-${i}`)
         return
       }
       const imageMatch = line.match(/^!\[([^\]]*)\]\(([^)]+)\)$/)
       if (imageMatch) {
         flushList(`ul-${i}`)
+        flushFaq(`faq-${i}`)
         contentBlocks.push(
           <figure key={i} className="my-8">
-            <div className="relative aspect-[16/10] overflow-hidden rounded-xl">
+            <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-border-sage/50 shadow-sm">
               <Image src={imageMatch[2]} alt={imageMatch[1]} title={imageMatch[1]} fill className="object-cover" />
             </div>
             <figcaption className="mt-2 text-center font-sans text-xs text-ink-soft/60">
@@ -133,6 +181,14 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
         return
       }
       flushList(`ul-${i}`)
+      if (inFaq && pendingQuestion) {
+        pendingAnswers.push(
+          <p key={i} className="mb-3 font-sans text-[17px] leading-[1.8] text-ink-soft last:mb-0">
+            {renderInline(line, `faqa-${i}`)}
+          </p>
+        )
+        return
+      }
       const isFirst = firstParagraph
       firstParagraph = false
       contentBlocks.push(
@@ -149,6 +205,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
       )
     })
     flushList('ul-end')
+    flushFaq('faq-end')
   }
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -218,6 +275,8 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
                 {post.category}
               </span>
               <span className="w-px h-3 bg-gold/30" />
+              <span className="text-[10px] text-white/50 font-sans">By {post.author}</span>
+              <span className="w-px h-3 bg-gold/30" />
               <span className="text-[10px] text-white/50 font-sans">{post.date}</span>
               <span className="w-px h-3 bg-gold/30" />
               <span className="text-[10px] text-white/50 font-sans">{post.readTime}</span>
@@ -242,7 +301,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              <div className="aspect-[16/9] relative rounded-xl overflow-hidden mb-10">
+              <div className="aspect-[16/9] relative rounded-xl overflow-hidden mb-10 border border-border-sage/50 shadow-sm">
                 <Image src={post.image} alt={post.alt} title={post.alt} fill className="object-cover" />
               </div>
             </motion.div>
@@ -276,6 +335,25 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
                   <p className="font-sans text-xs text-ink-soft/60">{post.date} · {post.readTime}</p>
                 </div>
               </div>
+              {tocHeadings.length >= 3 && (
+                <nav className="mb-10 rounded-xl border border-border-sage bg-cream-dark/60 p-6">
+                  <p className="mb-3 text-[11px] font-medium uppercase tracking-[0.22em] text-sage">
+                    In this article
+                  </p>
+                  <ul className="space-y-2">
+                    {tocHeadings.map((h) => (
+                      <li key={h.id}>
+                        <a
+                          href={`#${h.id}`}
+                          className="font-sans text-sm text-ink-soft underline-offset-4 hover:text-sage hover:underline"
+                        >
+                          {h.text}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+              )}
               {contentBlocks}
             </motion.div>
 
@@ -306,6 +384,33 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
 
             {/* Share / Navigate */}
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mt-12 pt-8 border-t border-border-sage">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="mr-1 text-xs font-medium uppercase tracking-[0.18em] text-ink-soft/60">
+                  Share
+                </span>
+                <button
+                  onClick={copyLink}
+                  className="rounded-full border border-border-sage bg-white px-4 py-2 text-xs font-medium text-ink-soft transition-colors hover:border-sage hover:text-sage"
+                >
+                  {copied ? 'Copied' : 'Copy link'}
+                </button>
+                <a
+                  href={`https://wa.me/?text=${shareText}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full border border-border-sage bg-white px-4 py-2 text-xs font-medium text-ink-soft transition-colors hover:border-sage hover:text-sage"
+                >
+                  WhatsApp
+                </a>
+                <a
+                  href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(postUrl)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full border border-border-sage bg-white px-4 py-2 text-xs font-medium text-ink-soft transition-colors hover:border-sage hover:text-sage"
+                >
+                  Facebook
+                </a>
+              </div>
               <Link
                 href="/blog"
                 className="inline-flex items-center gap-2 text-sm text-sage hover:text-sage-dark transition-colors font-medium"
