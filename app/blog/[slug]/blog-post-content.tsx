@@ -207,6 +207,31 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
               })}
             </motion.div>
 
+            {/* Workshop CTA */}
+            <div className="mt-12 rounded-2xl bg-moss px-7 py-9 text-center md:px-10">
+              <p className="text-[11px] uppercase tracking-[0.22em] text-gold">Make something living</p>
+              <h2 className="mt-3 font-serif text-2xl leading-snug text-white md:text-3xl">
+                Try it yourself in Lalitpur
+              </h2>
+              <p className="mx-auto mt-3 max-w-md font-sans text-sm leading-relaxed text-white/75">
+                Join a plant art workshop, or book a consultation for your team or space.
+              </p>
+              <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+                <Link
+                  href="/services/plant-art-workshops"
+                  className="rounded-full bg-white px-6 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-cream"
+                >
+                  Explore workshops
+                </Link>
+                <Link
+                  href="/consultation"
+                  className="rounded-full border border-white/50 px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-white/10"
+                >
+                  Book a consultation
+                </Link>
+              </div>
+            </div>
+
             {/* Share / Navigate */}
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mt-12 pt-8 border-t border-border-sage">
               <Link
