@@ -126,13 +126,13 @@ export function BentoServices() {
               <div className="relative z-10 flex h-full flex-col">
                 <div className="flex items-center justify-between">
                   <span className={`text-[10px] uppercase tracking-[0.3em] font-sans ${
-                    service.tone === 'dark' || service.tone === 'image' ? 'text-white/80' : 'text-sage/55'
+                    service.tone === 'dark' || service.tone === 'image' ? 'rounded-full bg-black/40 px-3 py-1 text-white/85 backdrop-blur-[2px]' : 'text-sage/55'
                   }`}>
                     {service.eyebrow}
                   </span>
                   <span className={`rounded-full px-3 py-1 text-[10px] uppercase tracking-[0.2em] ${
                     service.tone === 'dark' || service.tone === 'image'
-                      ? 'border border-white/20 text-white/85'
+                      ? 'border border-white/20 bg-black/40 text-white/85'
                       : 'border border-sage/20 text-sage-dark'
                   }`}>
                     {String(index + 1).padStart(2, '0')}
