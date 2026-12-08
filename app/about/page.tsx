@@ -53,6 +53,9 @@ const team = [
     image: '/team-saurav-shrestha.png',
     alt: 'Saurav Shrestha — Developer',
   },
+]
+
+const formerTeam = [
   {
     name: 'Aiska Karki',
     role: 'Social Media Intern',
@@ -331,6 +334,38 @@ export default function AboutPage() {
             </p>
             <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {team.map((member) => (
+                <div key={member.name} className="group">
+                  <div className="relative aspect-square overflow-hidden rounded-2xl mb-4">
+                    <Image
+                      src={member.image}
+                      alt={member.alt}
+                      fill
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <h3 className="font-sans text-lg font-semibold text-[#454C23]">{member.name}</h3>
+                  <p className="text-[11px] uppercase tracking-[0.16em] text-[#737F3C]">{member.role}</p>
+                </div>
+              ))}
+            </div>
+          </motion.div>
+        </motion.section>
+
+        <motion.section
+          className="mx-auto max-w-6xl px-6 pb-16 md:px-10"
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={container}
+        >
+          <motion.div variants={rise} className="rounded-[22px] border border-[#cfd9d2] bg-[#f8fbf7] px-7 py-8 md:px-8 md:py-10">
+            <p className="text-xs tracking-[0.16em] text-[#737F3C]">FORMER EMPLOYEES</p>
+            <h2 className="mt-3 font-serif text-4xl text-[#454C23] md:text-5xl">Former Employees</h2>
+            <p className="mt-4 max-w-3xl leading-relaxed text-[#3d5145]">
+              People who were part of the Mulin journey and helped shape what we are today.
+            </p>
+            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {formerTeam.map((member) => (
                 <div key={member.name} className="group">
                   <div className="relative aspect-square overflow-hidden rounded-2xl mb-4">
                     <Image
