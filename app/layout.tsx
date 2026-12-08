@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         url: '/logo-mulin.png',
         width: 1650,
         height: 1515,
-        alt: 'Mulin Venture logo — Nurture through Nature',
+        alt: 'Mulin Venture logo, Nurture through Nature',
       },
     ],
   },
