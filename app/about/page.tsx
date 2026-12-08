@@ -43,9 +43,9 @@ const team = [
   },
   {
     name: 'Saurav Shrestha',
-    role: 'Developer',
+    role: 'Software Engineer',
     image: '/team-saurav-shrestha.png',
-    alt: 'Saurav Shrestha — Developer',
+    alt: 'Saurav Shrestha — Software Engineer',
   },
 ]
 
@@ -58,9 +58,9 @@ const formerTeam = [
   },
   {
     name: 'Sudip Pradhan',
-    role: 'Developer',
+    role: 'Software Engineer',
     image: '/team-sudip-pradhan.jpg',
-    alt: 'Sudip Pradhan — Developer',
+    alt: 'Sudip Pradhan — Software Engineer',
   },
 ]
 
