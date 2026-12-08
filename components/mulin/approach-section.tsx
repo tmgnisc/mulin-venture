@@ -31,7 +31,7 @@ type ApproachSectionProps = {
 }
 
 export function ApproachSection({ title, subtitle, items, accent = '#737F3C' }: ApproachSectionProps) {
-  const images = items.map((item) => ({ src: item.image, alt: item.alt }))
+  const images = items.map((item) => ({ src: item.image, alt: item.alt, credit: item.credit }))
   const lightbox = useLightbox(images)
 
   return (
@@ -97,14 +97,23 @@ export function ApproachSection({ title, subtitle, items, accent = '#737F3C' }: 
               </div>
 
               <div
-                className={`cursor-pointer overflow-hidden rounded-[28px] border border-[#d8ddd7] bg-[#f7f9f5] shadow-[0_18px_40px_rgba(18,31,25,0.06)] transition-transform hover:scale-[1.02] ${index % 2 === 1 ? 'md:order-1' : ''}`}
+                className={`relative cursor-pointer overflow-hidden rounded-[28px] border border-[#d8ddd7] bg-[#f7f9f5] shadow-[0_18px_40px_rgba(18,31,25,0.06)] transition-transform hover:scale-[1.02] ${item.protected ? 'select-none' : ''} ${index % 2 === 1 ? 'md:order-1' : ''}`}
                 onClick={() => lightbox.open(index)}
+                onContextMenu={item.protected ? (e) => e.preventDefault() : undefined}
               >
                 <img
                   src={item.image}
                   alt={item.alt}
-                  className="w-full h-auto block"
+                  className="w-full h-auto block select-none"
+                  draggable={false}
+                  onDragStart={(e) => e.preventDefault()}
+                  onContextMenu={item.protected ? (e) => e.preventDefault() : undefined}
                 />
+                {item.credit && (
+                  <span className="pointer-events-none absolute bottom-3 right-3 rounded-full bg-black/55 px-3 py-1 text-[10px] uppercase tracking-[0.16em] text-white">
+                    {item.credit}
+                  </span>
+                )}
               </div>
             </motion.div>
           ))}

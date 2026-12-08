@@ -7,6 +7,7 @@ import { X, ChevronLeft, ChevronRight } from 'lucide-react'
 type LightboxImage = {
   src: string
   alt: string
+  credit?: string
 }
 
 type LightboxProps = {
@@ -49,6 +50,7 @@ export function Lightbox({ images, index, isOpen, onClose, onPrev, onNext }: Lig
           transition={{ duration: 0.2 }}
           className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/90 backdrop-blur-sm"
           onClick={onClose}
+          onContextMenu={(e) => e.preventDefault()}
         >
           <button
             onClick={onClose}
@@ -92,8 +94,16 @@ export function Lightbox({ images, index, isOpen, onClose, onPrev, onNext }: Lig
             <img
               src={images[index].src}
               alt={images[index].alt}
-              className="max-h-[85vh] rounded-[16px] object-contain"
+              className="max-h-[85vh] rounded-[16px] object-contain select-none"
+              draggable={false}
+              onDragStart={(e) => e.preventDefault()}
+              onContextMenu={(e) => e.preventDefault()}
             />
+            {images[index].credit && (
+              <p className="mt-3 text-center text-sm text-white/80">
+                {images[index].credit}
+              </p>
+            )}
             {images.length > 1 && (
               <p className="mt-3 text-center text-sm text-white/60">
                 {index + 1} / {images.length}

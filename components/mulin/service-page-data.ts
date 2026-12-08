@@ -4,6 +4,8 @@ export type ApproachItem = {
   image: string
   alt: string
   caption: string
+  credit?: string
+  protected?: boolean
 }
 
 export type ServicePageContent = {
