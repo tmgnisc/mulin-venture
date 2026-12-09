@@ -252,7 +252,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
             <Image src={post.image} alt={post.alt} title={post.alt} fill className="object-cover" />
           </div>
           <div className="absolute inset-0 bg-linear-to-t from-moss via-moss/80 to-moss/60" />
-          <div className="relative mx-auto max-w-[800px] px-[clamp(20px,5vw,80px)] text-center">
+          <div className="relative mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] text-center">
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
@@ -295,7 +295,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
 
         {/* Content */}
         <section className="bg-cream py-16 md:py-20">
-          <div className="mx-auto max-w-[720px] px-[clamp(20px,5vw,80px)]">
+          <div className="mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)]">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -431,7 +431,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
               >
                 Related Articles
               </h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 {relatedPosts.map((related) => (
                   <Link
                     key={related.slug}
