@@ -426,7 +426,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
           <section className="bg-cream-dark py-[clamp(60px,8vw,100px)]">
             <div className="mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)]">
               <h2
-                className="font-serif text-ink mb-10 text-center"
+                className="font-serif text-ink mb-10"
                 style={{ fontSize: 'clamp(1.5rem, 3vw, 2rem)' }}
               >
                 Related Articles
