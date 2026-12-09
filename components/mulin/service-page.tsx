@@ -65,7 +65,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                   {content.eyebrow}
                 </p>
               )}
-              <h1 className={`${isWorkshop ? 'mt-2' : 'mt-5'} font-serif leading-[0.96] text-white" style={{ fontSize: 'clamp(2.7rem, 5.2vw, 4.7rem)' }}>
+              <h1 className={`${isWorkshop ? 'mt-2' : 'mt-5'} font-serif leading-[0.96] text-white`} style={{ fontSize: 'clamp(2.7rem, 5.2vw, 4.7rem)' }}>
                 {content.title}
               </h1>
               <p className="mt-6 max-w-2xl text-[clamp(1rem,1.2vw,1.2rem)] leading-relaxed text-white/80">
