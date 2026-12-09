@@ -40,6 +40,7 @@ const rise: Variants = {
 export function ServicePage({ content, slugArr }: ServicePageProps) {
   const breadcrumbSegments = slugArr ?? [content.slug]
   const pagePath = breadcrumbSegments.length > 0 ? `/${breadcrumbSegments.join('/')}` : undefined
+  const isWorkshop = pagePath === '/services/plant-art-workshops'
   const showcaseImages = content.showcase?.items.map((s) => ({ src: s.image, alt: s.alt })) ?? []
   const showcaseLightbox = useLightbox(showcaseImages)
   return (
@@ -62,7 +63,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
               <p className="inline-flex rounded-full border border-white/10 bg-white/10 px-4 py-1.5 text-[11px] uppercase tracking-[0.22em] text-white/80 backdrop-blur-sm">
                 {content.eyebrow}
               </p>
-              <h1 className="mt-5 font-serif leading-[0.96] text-white" style={{ fontSize: 'clamp(2.7rem, 5.6vw, 5.2rem)' }}>
+              <h1 className="mt-5 font-serif leading-[0.96] text-white" style={{ fontSize: 'clamp(2.7rem, 5.2vw, 4.7rem)' }}>
                 {content.title}
               </h1>
               <p className="mt-6 max-w-2xl text-[clamp(1rem,1.2vw,1.2rem)] leading-relaxed text-white/80">
@@ -76,15 +77,17 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full bg-[#FFBE71] px-6 py-3 text-sm font-medium text-[#2B2F16] transition-transform duration-200 hover:-translate-y-0.5"
                 >
-                  Request Consultation
+                  {isWorkshop ? 'Book on WhatsApp' : 'Request Consultation'}
                   <ArrowRight className="h-4 w-4" />
                 </a>
-                <Link
-                  href="/services"
-                  className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-6 py-3 text-sm text-white/90 backdrop-blur-sm transition-colors hover:bg-white/15"
-                >
-                  Back to Services
-                </Link>
+                {!isWorkshop && (
+                  <Link
+                    href="/services"
+                    className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-6 py-3 text-sm text-white/90 backdrop-blur-sm transition-colors hover:bg-white/15"
+                  >
+                    Back to Services
+                  </Link>
+                )}
                 {pagePath === '/services/plant-art-workshops' && (
                   <Link
                     href="/blog/wellness-workshop-kathmandu-kokedama"
@@ -96,7 +99,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                 )}
               </div>
 
-              <div className="mt-10 grid grid-cols-3 gap-3">
+              <div className="mt-10 grid grid-cols-1 gap-3 min-[420px]:grid-cols-3">
                 {content.stats.map((stat) => (
                   <motion.div
                     key={stat.label}
@@ -104,7 +107,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                     className="rounded-2xl border border-white/10 bg-white/10 p-4 backdrop-blur-sm"
                     whileHover={{ y: -3 }}
                   >
-                    <div className="font-serif text-3xl leading-none text-white">{stat.value}</div>
+                    <div className={`font-serif leading-none text-white ${isWorkshop ? 'text-2xl' : 'text-3xl'}`}>{stat.value}</div>
                     <p className="mt-2 text-[11px] uppercase tracking-[0.16em] text-white/60">{stat.label}</p>
                   </motion.div>
                 ))}
@@ -119,7 +122,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                   <div className="absolute inset-0 bg-linear-to-t from-black/56 via-black/10 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6">
                     <div className="max-w-sm">
-                      <p className="text-[10px] uppercase tracking-[0.3em] text-white/55">Service Preview</p>
+                      <p className="text-[10px] uppercase tracking-[0.3em] text-white/55">{isWorkshop ? 'Saturday workshop' : 'Service Preview'}</p>
                       <p className="mt-2 text-sm leading-relaxed text-white/80">
                         {content.heroNote}
                       </p>
@@ -143,7 +146,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
             <motion.div variants={rise} className="lg:sticky lg:top-28 self-start">
               <p className="text-[11px] uppercase tracking-[0.22em] text-[#6f7f77]">{content.overviewTitle}</p>
               <h2 className="mt-3 max-w-xl font-serif text-[clamp(2rem,3.4vw,3.2rem)] leading-[1.02] text-[#454C23]">
-                {content.title} with context, not decoration.
+                {isWorkshop ? 'Make something living, together.' : `${content.title} with context, not decoration.`}
               </h2>
               <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-[#496055]">
                 {content.overviewBody}
@@ -170,9 +173,11 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                   <div className="relative min-h-52 overflow-hidden bg-[#454C23]">
                     <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_25%,rgba(198,169,106,0.25),transparent_28%),radial-gradient(circle_at_70%_70%,rgba(255,255,255,0.08),transparent_34%)]" />
                     <div className="absolute inset-0 p-6 text-white">
-                      <p className="text-[10px] uppercase tracking-[0.24em] text-white/50">Foundation</p>
+                      <p className="text-[10px] uppercase tracking-[0.24em] text-white/50">{isWorkshop ? 'Everything provided' : 'Foundation'}</p>
                       <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/76">
-                        A focused starting point that defines the standards before the rest of the project decisions lock in.
+                        {isWorkshop
+                          ? 'Plant, moss, soil, string, tools, guidance and a printed care sheet are included in your session.'
+                          : 'A focused starting point that defines the standards before the rest of the project decisions lock in.'}
                       </p>
                     </div>
                   </div>
@@ -192,7 +197,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                   <div className="mb-6 flex items-center justify-between">
                     <span className="text-[10px] uppercase tracking-[0.24em] text-[#7a8c83]">0{index + 2}</span>
                     <span className="rounded-full border border-[#454C23]/10 bg-white/70 px-3 py-1 text-[10px] uppercase tracking-[0.18em] text-[#55665d]">
-                      Detail
+                      {isWorkshop ? 'Included' : 'Detail'}
                     </span>
                   </div>
                   <h3 className="font-serif text-[clamp(1.45rem,1.9vw,2rem)] leading-[1.02] text-[#454C23]">
@@ -277,7 +282,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
 
               <p className="text-[11px] uppercase tracking-[0.22em] text-white/55">{content.outcomesTitle}</p>
               <h2 className="mt-3 max-w-md font-serif text-[clamp(2rem,3.2vw,3rem)] leading-[1.02]">
-                Practical outcomes, not abstract promises.
+                {isWorkshop ? 'You leave with more than a plant.' : 'Practical outcomes, not abstract promises.'}
               </h2>
               <a
                 href={getProductWhatsAppLink(content.title, pagePath)}
