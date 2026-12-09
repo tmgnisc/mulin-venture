@@ -254,7 +254,7 @@ const servicePages: Record<string, ServicePageContent> = {
       { step: '02', title: 'Make your plant art', body: 'Shape, wrap and finish your piece with guidance at every step.' },
       { step: '03', title: 'Take it home', body: 'Leave with your creation and a printed care sheet so it keeps growing with you.' },
     ],
-    outcomesTitle: 'Expected outcomes',
+    outcomesTitle: 'What you take home',
     outcomes: [
       { title: 'A living piece you made', body: 'Your finished plant art goes home with you, ready for a desk, shelf or window.' },
       { title: 'Confidence to care for it', body: 'Simple care guidance helps you water, place and look after your plant.' },
