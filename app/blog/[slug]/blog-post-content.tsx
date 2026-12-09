@@ -100,7 +100,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
       pendingQuestion = null
       pendingAnswers = []
       contentBlocks.push(
-        <details key={key} className="group mb-3 rounded-xl border border-border-sage bg-white/60 px-5 py-4">
+        <details key={key} className="group mb-3 rounded-2xl border border-border-sage bg-white px-5 py-4 shadow-sm transition-colors hover:border-sage/60">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-sans text-[17px] font-semibold text-ink">
             {question}
             <span className="shrink-0 text-xl leading-none text-sage transition-transform duration-300 group-open:rotate-45">+</span>
@@ -114,7 +114,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
       const items = listItems
       listItems = []
       contentBlocks.push(
-        <ul key={key} className="my-6 list-disc space-y-2.5 pl-6 marker:text-sage">
+        <ul key={key} className="my-7 list-disc space-y-3 pl-6 marker:text-sage">
           {items.map((item, j) => (
             <li key={j} className="font-sans text-[17px] leading-[1.8] text-ink-soft">
               {renderInline(item, `li-${key}-${j}`)}
@@ -135,7 +135,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
         tocHeadings.push({ id: headingId, text: headingText })
         inFaq = headingText === 'Frequently asked questions'
         contentBlocks.push(
-          <h2 key={i} id={headingId} className="mb-5 mt-12 scroll-mt-28 font-serif text-2xl leading-snug text-ink md:text-[1.75rem]">
+          <h2 key={i} id={headingId} className="mb-5 mt-14 scroll-mt-28 border-l-4 border-gold pl-4 font-serif text-2xl leading-snug text-ink first:mt-0 md:text-[1.85rem]">
             {headingText}
           </h2>
         )
@@ -170,10 +170,10 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
         flushFaq(`faq-${i}`)
         contentBlocks.push(
           <figure key={i} className="my-8">
-            <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-border-sage/50 shadow-sm">
+            <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-border-sage/50 shadow-sm">
               <Image src={imageMatch[2]} alt={imageMatch[1]} title={imageMatch[1]} fill className="object-cover" />
             </div>
-            <figcaption className="mt-2 text-center font-sans text-xs text-ink-soft/60">
+            <figcaption className="mt-3 font-sans text-xs leading-relaxed text-ink-soft/60">
               {imageMatch[1]}
             </figcaption>
           </figure>
@@ -239,7 +239,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
   return (
     <>
       <div
-        className="fixed left-0 top-0 z-[60] h-[3px] bg-sage"
+        className="fixed left-0 top-0 z-[60] h-[3px] bg-linear-to-r from-sage to-gold"
         style={{ width: `${progress}%` }}
       />
       <Navigation />
@@ -252,7 +252,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
             <Image src={post.image} alt={post.alt} title={post.alt} fill className="object-cover" />
           </div>
           <div className="absolute inset-0 bg-linear-to-t from-moss via-moss/80 to-moss/60" />
-          <div className="relative mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] text-center">
+          <div className="relative mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)]">
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
@@ -269,7 +269,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="flex items-center justify-center gap-3 mb-4"
+              className="flex flex-wrap items-center gap-3 mb-5"
             >
               <span className="text-[10px] uppercase tracking-[0.22em] text-gold font-sans">
                 {post.category}
@@ -285,11 +285,19 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="font-serif text-white leading-[1.08]"
+              className="max-w-4xl font-serif text-white leading-[1.08]"
               style={{ fontSize: 'clamp(1.8rem, 3.5vw, 3rem)' }}
             >
               {post.title}
             </motion.h1>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              className="mt-5 max-w-2xl font-sans text-base leading-relaxed text-white/75"
+            >
+              {post.excerpt}
+            </motion.p>
           </div>
         </section>
 
@@ -301,16 +309,17 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              <div className="aspect-[16/9] relative rounded-xl overflow-hidden mb-10 border border-border-sage/50 shadow-sm">
+              <div className="aspect-[16/10] md:aspect-[21/9] relative rounded-2xl overflow-hidden mb-10 border border-border-sage/50 shadow-sm">
                 <Image src={post.image} alt={post.alt} title={post.alt} fill className="object-cover" />
               </div>
             </motion.div>
 
-            <motion.div
+            <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-14">
+            <motion.article
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.4 }}
-              className="prose prose-sm max-w-none"
+              className="prose prose-sm min-w-0 max-w-none"
               style={{
                 '--tw-prose-body': 'var(--ink-soft)',
                 '--tw-prose-headings': 'var(--ink)',
@@ -335,38 +344,46 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
                   <p className="font-sans text-xs text-ink-soft/60">{post.date} · {post.readTime}</p>
                 </div>
               </div>
-              {tocHeadings.length >= 3 && (
-                <nav className="mb-10 rounded-xl border border-border-sage bg-cream-dark/60 p-6">
-                  <p className="mb-3 text-[11px] font-medium uppercase tracking-[0.22em] text-sage">
+              {contentBlocks}
+            </motion.article>
+            {tocHeadings.length >= 3 && (
+              <aside className="order-first lg:order-none">
+                <nav className="rounded-2xl border border-border-sage bg-cream-dark/50 p-6 lg:sticky lg:top-28">
+                  <p className="mb-4 text-[11px] font-medium uppercase tracking-[0.22em] text-sage">
                     In this article
                   </p>
-                  <ul className="space-y-2">
-                    {tocHeadings.map((h) => (
+                  <ul className="space-y-1">
+                    {tocHeadings.map((h, index) => (
                       <li key={h.id}>
                         <a
                           href={`#${h.id}`}
-                          className="font-sans text-sm text-ink-soft underline-offset-4 hover:text-sage hover:underline"
+                          className="flex gap-3 rounded-lg px-2 py-2 font-sans text-sm leading-snug text-ink-soft transition-colors hover:bg-white hover:text-sage"
                         >
-                          {h.text}
+                          <span className="shrink-0 text-xs font-semibold text-sage/70">
+                            {String(index + 1).padStart(2, '0')}
+                          </span>
+                          <span>{h.text}</span>
                         </a>
                       </li>
                     ))}
                   </ul>
                 </nav>
-              )}
-              {contentBlocks}
-            </motion.div>
+              </aside>
+            )}
+            </div>
 
             {/* Workshop CTA */}
-            <div className="mt-12 rounded-2xl bg-moss px-7 py-9 text-center md:px-10">
+            <div className="mt-14 rounded-2xl bg-moss px-7 py-9 md:flex md:items-center md:justify-between md:gap-10 md:px-10">
+              <div>
               <p className="text-[11px] uppercase tracking-[0.22em] text-gold">Make something living</p>
               <h2 className="mt-3 font-serif text-2xl leading-snug text-white md:text-3xl">
                 Try it yourself in Lalitpur
               </h2>
-              <p className="mx-auto mt-3 max-w-md font-sans text-sm leading-relaxed text-white/75">
+              <p className="mt-3 max-w-xl font-sans text-sm leading-relaxed text-white/75">
                 Join a plant art workshop, or book a consultation for your team or space.
               </p>
-              <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+              </div>
+              <div className="mt-6 flex shrink-0 flex-wrap items-center gap-3 md:mt-0">
                 <Link
                   href="/services/plant-art-workshops"
                   className="rounded-full bg-white px-6 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-cream"
@@ -436,7 +453,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
                   <Link
                     key={related.slug}
                     href={`/blog/${related.slug}`}
-                    className="group block bg-cream rounded-xl overflow-hidden border border-border-sage hover:shadow-sm transition-shadow"
+                    className="group block overflow-hidden rounded-2xl border border-border-sage bg-cream transition-shadow hover:shadow-md"
                   >
                     <div className="relative aspect-[16/9] overflow-hidden">
                       <Image
@@ -454,7 +471,10 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
                       <h3 className="font-serif text-ink leading-snug mt-1 group-hover:text-sage transition-colors">
                         {related.title}
                       </h3>
-                      <p className="font-sans text-xs text-ink-soft/60 mt-2">
+                      <p className="mt-2 line-clamp-2 font-sans text-sm leading-relaxed text-ink-soft">
+                        {related.excerpt}
+                      </p>
+                      <p className="font-sans text-xs text-ink-soft/60 mt-3">
                         {related.date} · {related.readTime}
                       </p>
                     </div>
