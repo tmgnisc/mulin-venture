@@ -135,7 +135,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
         tocHeadings.push({ id: headingId, text: headingText })
         inFaq = headingText === 'Frequently asked questions'
         contentBlocks.push(
-          <h2 key={i} id={headingId} className="mb-5 mt-14 scroll-mt-28 border-l-4 border-gold pl-4 font-serif text-2xl leading-snug text-ink first:mt-0 md:text-[1.85rem]">
+          <h2 key={i} id={headingId} className="mb-5 mt-14 scroll-mt-28 border-l-4 border-sage pl-4 font-serif text-2xl leading-snug text-ink first:mt-0 md:text-[1.85rem]">
             {headingText}
           </h2>
         )
