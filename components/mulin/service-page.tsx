@@ -60,10 +60,12 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
             variants={container}
           >
             <motion.div variants={rise} className="max-w-2xl">
-              <p className="inline-flex rounded-full border border-white/10 bg-white/10 px-4 py-1.5 text-[11px] uppercase tracking-[0.22em] text-white/80 backdrop-blur-sm">
-                {content.eyebrow}
-              </p>
-              <h1 className="mt-5 font-serif leading-[0.96] text-white" style={{ fontSize: 'clamp(2.7rem, 5.2vw, 4.7rem)' }}>
+              {!isWorkshop && (
+                <p className="inline-flex rounded-full border border-white/10 bg-white/10 px-4 py-1.5 text-[11px] uppercase tracking-[0.22em] text-white/80 backdrop-blur-sm">
+                  {content.eyebrow}
+                </p>
+              )}
+              <h1 className={`${isWorkshop ? 'mt-2' : 'mt-5'} font-serif leading-[0.96] text-white" style={{ fontSize: 'clamp(2.7rem, 5.2vw, 4.7rem)' }}>
                 {content.title}
               </h1>
               <p className="mt-6 max-w-2xl text-[clamp(1rem,1.2vw,1.2rem)] leading-relaxed text-white/80">
@@ -91,7 +93,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                 {pagePath === '/services/plant-art-workshops' && (
                   <Link
                     href="/blog/wellness-workshop-kathmandu-kokedama"
-                    className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-6 py-3 text-sm text-white/90 backdrop-blur-sm transition-colors hover:bg-white/15"
+                    className="inline-flex items-center gap-2 rounded-full border border-white/40 bg-transparent px-6 py-3 text-sm text-white transition-colors hover:bg-white/10"
                   >
                     Read the Workshop Journal
                     <ArrowRight className="h-4 w-4" />
@@ -108,7 +110,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                     whileHover={{ y: -3 }}
                   >
                     <div className={`font-serif leading-none text-white ${isWorkshop ? 'text-2xl' : 'text-3xl'}`}>{stat.value}</div>
-                    <p className="mt-2 text-[11px] uppercase tracking-[0.16em] text-white/60">{stat.label}</p>
+                    <p className="mt-2 text-xs uppercase tracking-[0.14em] text-white/75">{stat.label}</p>
                   </motion.div>
                 ))}
               </div>
@@ -116,14 +118,14 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
 
             <motion.div variants={rise} className="relative">
               <div className="absolute -left-8 top-8 h-32 w-32 rounded-full blur-3xl" style={{ backgroundColor: `${content.accent}26` }} />
-              <div className="rounded-[30px] border border-white/10 bg-white/5 p-4 shadow-[0_30px_70px_rgba(0,0,0,0.26)] backdrop-blur-md">
-                <div className="relative h-[420px] overflow-hidden rounded-[24px] border border-white/10 md:h-[520px]">
-                  <Image src={content.heroImage} alt={content.heroAlt} fill className="object-cover" priority />
-                  <div className="absolute inset-0 bg-linear-to-t from-black/56 via-black/10 to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6">
+              <div className="overflow-hidden rounded-[28px] border border-white/10 shadow-[0_30px_70px_rgba(0,0,0,0.26)]">
+                <div className="relative h-[380px] overflow-hidden md:h-[500px]">
+                  <Image src={content.heroImage} alt={content.heroAlt} fill className="object-cover object-center" priority />
+                  <div className="absolute inset-0 bg-linear-to-t from-black/35 via-transparent to-transparent" />
+                  <div className="absolute inset-x-4 bottom-4 rounded-2xl bg-[#2B2F16]/88 p-5 backdrop-blur-sm">
                     <div className="max-w-sm">
-                      <p className="text-[10px] uppercase tracking-[0.3em] text-white/55">{isWorkshop ? 'Saturday workshop' : 'Service Preview'}</p>
-                      <p className="mt-2 text-sm leading-relaxed text-white/80">
+                      <p className="text-[11px] uppercase tracking-[0.24em] text-[#FFBE71]">{isWorkshop ? 'Saturday workshop' : 'Service Preview'}</p>
+                      <p className="mt-2 text-sm leading-relaxed text-white/90">
                         {content.heroNote}
                       </p>
                     </div>
@@ -135,7 +137,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
           </motion.div>
         </section>
 
-        <section className="mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] py-[clamp(56px,7vw,96px)]">
+        <section className="mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] py-[clamp(48px,6vw,80px)]">
           <motion.div
             className="grid gap-8 lg:grid-cols-[0.88fr_1.12fr] lg:items-start"
             initial="hidden"
@@ -158,7 +160,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                 variants={rise}
                 whileHover={{ y: -6, scale: 1.01 }}
                 transition={{ type: 'spring', stiffness: 250, damping: 20 }}
-                className="md:col-span-2 overflow-hidden rounded-[30px] border border-[#d7dfda] bg-white shadow-[0_18px_45px_rgba(18,31,25,0.05)]"
+                className="md:col-span-2 overflow-hidden rounded-3xl border border-[#d7dfda] bg-white shadow-sm"
               >
                 <div className="grid gap-0 md:grid-cols-[1.1fr_0.9fr]">
                   <div className="p-7 md:p-8">
@@ -166,7 +168,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                     <h3 className="mt-4 font-serif text-[clamp(1.75rem,2.4vw,2.6rem)] leading-[1.02] text-[#454C23]">
                       {content.features[0].title}
                     </h3>
-                    <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#737F3C]">
+                    <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-[#52665c]">
                       {content.features[0].body}
                     </p>
                   </div>
@@ -176,9 +178,18 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                       <p className="text-[10px] uppercase tracking-[0.24em] text-white/50">{isWorkshop ? 'Everything provided' : 'Foundation'}</p>
                       <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/76">
                         {isWorkshop
-                          ? 'Plant, moss, soil, string, tools, guidance and a printed care sheet are included in your session.'
+                          ? 'Everything you need is ready when you arrive.'
                           : 'A focused starting point that defines the standards before the rest of the project decisions lock in.'}
                       </p>
+                      {isWorkshop && (
+                        <div className="mt-5 flex flex-wrap gap-2">
+                          {['Plant', 'Moss', 'Soil', 'String', 'Tools', 'Care sheet'].map((item) => (
+                            <span key={item} className="rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs text-white">
+                              {item}
+                            </span>
+                          ))}
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -190,20 +201,17 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                   variants={rise}
                   whileHover={{ y: -5 }}
                   transition={{ type: 'spring', stiffness: 250, damping: 20 }}
-                  className={`overflow-hidden rounded-[26px] border p-6 shadow-[0_16px_35px_rgba(18,31,25,0.05)] ${
+                  className={`overflow-hidden rounded-3xl border p-6 shadow-sm ${
                     index === 0 ? 'border-[#dfe5df] bg-[#f7f9f5]' : 'border-[#d7dfda] bg-[#FFFFFF]'
                   }`}
                 >
                   <div className="mb-6 flex items-center justify-between">
                     <span className="text-[10px] uppercase tracking-[0.24em] text-[#7a8c83]">0{index + 2}</span>
-                    <span className="rounded-full border border-[#454C23]/10 bg-white/70 px-3 py-1 text-[10px] uppercase tracking-[0.18em] text-[#55665d]">
-                      {isWorkshop ? 'Included' : 'Detail'}
-                    </span>
                   </div>
                   <h3 className="font-serif text-[clamp(1.45rem,1.9vw,2rem)] leading-[1.02] text-[#454C23]">
                     {feature.title}
                   </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-[#737F3C]">{feature.body}</p>
+                  <p className="mt-3 text-[15px] leading-relaxed text-[#52665c]">{feature.body}</p>
                 </motion.article>
               ))}
             </motion.div>
@@ -220,9 +228,9 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
         )}
 
         <section className="border-y border-[#d8ddd7] bg-[#eef2ed]">
-          <div className="mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] py-[clamp(56px,7vw,96px)]">
+          <div className="mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] py-[clamp(48px,6vw,80px)]">
             <motion.div
-              className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-end"
+              className="max-w-3xl"
               initial="hidden"
               whileInView="show"
               viewport={{ once: true, amount: 0.2 }}
@@ -234,11 +242,6 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                   {content.processTitle}
                 </h2>
               </motion.div>
-              <motion.div variants={rise} className="rounded-[24px] border border-[#d6ddd7] bg-white px-5 py-4 shadow-[0_12px_28px_rgba(18,31,25,0.05)]">
-                <p className="text-sm leading-relaxed text-[#52665c]">
-                  {content.process.map((item) => item.title).join('  →  ')}
-                </p>
-              </motion.div>
             </motion.div>
 
             <motion.div className="mt-10 grid gap-4 lg:grid-cols-3" initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.16 }} variants={container}>
@@ -248,88 +251,74 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                   variants={rise}
                   whileHover={{ y: -7 }}
                   transition={{ type: 'spring', stiffness: 240, damping: 20 }}
-                  className={`relative overflow-hidden rounded-[28px] border p-6 shadow-[0_16px_35px_rgba(18,31,25,0.05)] ${
-                    index === 1 ? 'border-[#454C23] bg-[#454C23] text-white' : index === 2 ? 'border-[#E5ECFF] bg-[#FFFFFF]' : 'border-[#d4ddd8] bg-white'
-                  }`}
+                  className="relative overflow-hidden rounded-3xl border border-[#d4ddd8] bg-white p-7 shadow-sm"
                 >
-                  <div className={`absolute inset-x-0 top-0 h-1 ${index === 1 ? 'bg-[#FFBE71]' : 'bg-[#454C23]/10'}`} />
-                  <div className="mb-8 flex items-center justify-between">
-                    <span className={`text-[11px] uppercase tracking-[0.22em] ${index === 1 ? 'text-white/55' : 'text-[#7a8c83]'}`}>{item.step}</span>
-                    <span className={`rounded-full border px-3 py-1 text-[10px] uppercase tracking-[0.2em] ${index === 1 ? 'border-white/15 bg-white/10 text-white/80' : 'border-[#454C23]/10 bg-[#f3f6f1] text-[#55665d]'}`}>
-                      Stage {index + 1}
-                    </span>
-                  </div>
-                  <h3 className={`font-serif text-2xl ${index === 1 ? 'text-white' : 'text-[#454C23]'}`}>{item.title}</h3>
-                  <p className={`mt-3 text-sm leading-relaxed ${index === 1 ? 'text-white/76' : 'text-[#52665c]'}`}>{item.body}</p>
+                  <div className="absolute inset-x-0 top-0 h-1 bg-[#FFBE71]" />
+                  <span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#454C23] font-serif text-base text-white">
+                    {index + 1}
+                  </span>
+                  <h3 className="mt-6 font-serif text-2xl text-[#454C23]">{item.title}</h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-[#52665c]">{item.body}</p>
                 </motion.article>
               ))}
             </motion.div>
           </div>
         </section>
 
-        <section className="mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] py-[clamp(56px,7vw,96px)]">
+        <section className="mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] py-[clamp(48px,6vw,80px)]">
           <motion.div
-            className="grid gap-6 lg:grid-cols-[0.92fr_1.08fr] lg:items-stretch"
+            className="flex flex-wrap items-end justify-between gap-6"
             initial="hidden"
             whileInView="show"
-            viewport={{ once: true, amount: 0.18 }}
+            viewport={{ once: true, amount: 0.2 }}
             variants={container}
           >
-            <motion.div
-              variants={rise}
-              className="relative overflow-hidden rounded-[28px] bg-[#454C23] p-8 text-white shadow-[0_22px_50px_rgba(18,31,25,0.18)]"
-            >
-
-              <p className="text-[11px] uppercase tracking-[0.22em] text-white/55">{content.outcomesTitle}</p>
-              <h2 className="mt-3 max-w-md font-serif text-[clamp(2rem,3.2vw,3rem)] leading-[1.02]">
+            <motion.div variants={rise} className="max-w-2xl">
+              <p className="text-[11px] uppercase tracking-[0.22em] text-[#6f7f77]">{content.outcomesTitle}</p>
+              <h2 className="mt-3 font-serif text-[clamp(2rem,3.4vw,3rem)] leading-[1.02] text-[#454C23]">
                 {isWorkshop ? 'You leave with more than a plant.' : 'Practical outcomes, not abstract promises.'}
               </h2>
-              <a
-                href={getProductWhatsAppLink(content.title, pagePath)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-medium text-[#454C23] transition-transform hover:-translate-y-0.5"
-              >
-                Start the conversation
-                <ArrowRight className="h-4 w-4" />
-              </a>
             </motion.div>
+            <motion.a
+              variants={rise}
+              href={getProductWhatsAppLink(content.title, pagePath)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-[#454C23] px-5 py-3 text-sm font-medium text-white transition-transform hover:-translate-y-0.5"
+            >
+              {isWorkshop ? 'Book your seat' : 'Start the conversation'}
+              <ArrowRight className="h-4 w-4" />
+            </motion.a>
+          </motion.div>
 
-            <motion.div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3" variants={container}>
-              {content.outcomes.map((outcome, index) => (
-                <motion.article
-                  key={outcome.title}
-                  variants={rise}
-                  whileHover={{ y: -6, scale: 1.01 }}
-                  transition={{ type: 'spring', stiffness: 250, damping: 22 }}
-                  className={`relative overflow-hidden rounded-[24px] border p-6 ${
-                    index === 0 ? 'sm:col-span-2 border-[#454C23] bg-[#454C23] text-white' : index === 1 ? 'border-[#d7dfda] bg-[#FFFFFF]' : 'border-[#E5ECFF] bg-[#FFFFFF]'
-                  }`}
-                  style={{
-                    background:
-                      index === 0
-                        ? 'linear-gradient(180deg, #454C23 0%, #1d3d34 100%)'
-                        : index === 1
-                          ? `linear-gradient(180deg, ${content.accent}18 0%, rgba(251,250,245,0.98) 58%, rgba(251,250,245,1) 100%)`
-                          : `linear-gradient(180deg, ${content.accent}16 0%, rgba(247,241,230,0.98) 58%, rgba(247,241,230,1) 100%)`,
-                  }}
-                >
-                  <div className={`flex h-10 w-10 items-center justify-center rounded-full ${index === 0 ? 'bg-white/12 text-white' : 'bg-[#e6efe8] text-[#454C23]'}`}>
-                    <CheckIcon className="h-5 w-5" />
-                  </div>
-                  <h3 className={`mt-5 font-serif text-[clamp(1.45rem,1.8vw,2rem)] leading-tight ${index === 0 ? 'text-white' : 'text-[#454C23]'}`}>
-                    {outcome.title}
-                  </h3>
-                  <p className={`mt-3 text-sm leading-relaxed ${index === 0 ? 'text-white/76' : 'text-[#737F3C]'}`}>{outcome.body}</p>
-                </motion.article>
-              ))}
-            </motion.div>
+          <motion.div
+            className="mt-10 grid gap-4 md:grid-cols-3"
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, amount: 0.16 }}
+            variants={container}
+          >
+            {content.outcomes.map((outcome) => (
+              <motion.article
+                key={outcome.title}
+                variants={rise}
+                whileHover={{ y: -5 }}
+                transition={{ type: 'spring', stiffness: 250, damping: 22 }}
+                className="rounded-3xl border border-[#d7dfda] bg-[#f7f9f5] p-7 shadow-sm"
+              >
+                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#454C23] text-white">
+                  <CheckIcon className="h-5 w-5" />
+                </div>
+                <h3 className="mt-6 font-serif text-2xl leading-tight text-[#454C23]">{outcome.title}</h3>
+                <p className="mt-3 text-[15px] leading-relaxed text-[#52665c]">{outcome.body}</p>
+              </motion.article>
+            ))}
           </motion.div>
         </section>
 
         {content.showcase && content.showcase.items.length > 0 && (
           <section className="border-t border-[#d8ddd7] bg-[#f7f9f5]">
-            <div className="mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] py-[clamp(56px,7vw,96px)]">
+            <div className="mx-auto max-w-[1320px] px-[clamp(20px,5vw,80px)] py-[clamp(48px,6vw,80px)]">
               <motion.div
                 className="mx-auto max-w-2xl text-center"
                 initial="hidden"

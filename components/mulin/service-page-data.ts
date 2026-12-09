@@ -229,7 +229,7 @@ const servicePages: Record<string, ServicePageContent> = {
     title: 'Plant Art Workshops',
     summary:
       'Make your own living plant art in a guided, hands-on session. No experience is needed, and every participant takes their creation home.',
-    heroImage: '/corporate-workshop-group.jpg',
+    heroImage: '/corporate-workshop-hero.jpg',
     heroAlt: 'Workshop participants holding their finished plant art around a table in Lalitpur',
     heroNote:
       'Every Saturday at Hotel Harmony Bistro, Jhamsikhel, Lalitpur. Schools, teams and groups are welcome.',
