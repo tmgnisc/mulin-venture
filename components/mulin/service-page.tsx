@@ -164,7 +164,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
               >
                 <div className="grid gap-0 md:grid-cols-[1.1fr_0.9fr]">
                   <div className="p-7 md:p-8">
-                    <span className="text-[10px] uppercase tracking-[0.24em] text-[#7a8c83]">01</span>
+                    <span className="text-[11px] uppercase tracking-[0.2em] text-[#55665d]">01</span>
                     <h3 className="mt-4 font-serif text-[clamp(1.75rem,2.4vw,2.6rem)] leading-[1.02] text-[#454C23]">
                       {content.features[0].title}
                     </h3>
@@ -206,7 +206,7 @@ export function ServicePage({ content, slugArr }: ServicePageProps) {
                   }`}
                 >
                   <div className="mb-6 flex items-center justify-between">
-                    <span className="text-[10px] uppercase tracking-[0.24em] text-[#7a8c83]">0{index + 2}</span>
+                    <span className="text-[11px] uppercase tracking-[0.2em] text-[#55665d]">0{index + 2}</span>
                   </div>
                   <h3 className="font-serif text-[clamp(1.45rem,1.9vw,2rem)] leading-[1.02] text-[#454C23]">
                     {feature.title}
