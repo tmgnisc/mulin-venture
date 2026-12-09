@@ -27,7 +27,7 @@ This post explains how our corporate wellbeing workshops in Kathmandu Valley wor
 
 A plant-based team workshop gives your team a screen-free break to make something together, with no experience needed. Everyone takes home a living piece of plant art that keeps reminding them of the day. It suits teams of different sizes, and it supports wellbeing and sustainability goals at the same time.
 
-![A team holding their finished kokedama after a plant art workshop in Lalitpur](/Group.JPG)
+![Workshop participants holding their finished plant art around a table in Lalitpur](/corporate-workshop-group.jpg)
 
 ## Why plants work for team building
 
