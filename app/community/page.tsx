@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowRight, Leaf, MapPin } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Leaf, MapPin } from 'lucide-react'
 import { Navigation } from '@/components/mulin/navigation'
 import { Footer } from '@/components/mulin/footer'
 import { PageBreadcrumb } from '@/components/mulin/page-breadcrumb'
@@ -41,6 +41,18 @@ const programs = [
     text: 'Neighbourhood initiatives on local flora and fauna, and wildlife-friendly gardening.',
     href: '/products/biodiversity-toolkit',
   },
+]
+
+const communities: { name: string; detail: string; href?: string }[] = [
+  { name: 'KIEC', detail: 'Putalisadak' },
+  {
+    name: 'Junkiri EduCares',
+    detail: 'Plant art and kokedama workshop',
+    href: 'https://www.junkirieducares.com.np/',
+  },
+  { name: 'EcoTracker', detail: 'MOU' },
+  { name: 'Hotel Harmony', detail: 'Plant art workshop venue, Jhamsikhel' },
+  { name: 'Hult Prize', detail: 'Saraswati Multiple Campus' },
 ]
 
 const pillars = [
@@ -152,6 +164,45 @@ export default function CommunityPage() {
               <p className="mt-3 font-serif text-3xl text-[#224131] md:text-4xl">{item.label}</p>
             </motion.div>
           ))}
+        </motion.section>
+
+        <motion.section
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, amount: 0.15 }}
+          variants={container}
+          className="mx-auto max-w-6xl px-6 pb-4 md:px-10"
+        >
+          <motion.h2 variants={rise} className="text-center font-serif text-3xl text-[#454C23] md:text-4xl">
+            Communities we work with
+          </motion.h2>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {communities.map((community) => {
+              const card = (
+                <>
+                  <div className="flex items-start justify-between gap-4">
+                    <h3 className="font-serif text-2xl leading-tight text-[#223c30]">{community.name}</h3>
+                    {community.href ? <ArrowUpRight className="mt-1 h-5 w-5 shrink-0 text-[#737F3C]" /> : null}
+                  </div>
+                  <p className="mt-3 text-sm leading-relaxed text-[#3f5648] md:text-base">{community.detail}</p>
+                </>
+              )
+              const className =
+                'block rounded-2xl border border-[#454C23]/15 bg-[#f3f7f1] p-5 transition-colors duration-300 hover:border-[#454C23]/35 hover:bg-[#eef4ec]'
+
+              return (
+                <motion.div key={community.name} variants={rise} whileHover={{ y: -4 }}>
+                  {community.href ? (
+                    <a href={community.href} target="_blank" rel="noopener noreferrer" className={className}>
+                      {card}
+                    </a>
+                  ) : (
+                    <div className={className}>{card}</div>
+                  )}
+                </motion.div>
+              )
+            })}
+          </div>
         </motion.section>
 
         <section id="projects" className="mx-auto max-w-6xl px-6 py-14 md:px-10">
