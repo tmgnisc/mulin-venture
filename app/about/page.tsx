@@ -53,7 +53,7 @@ const formerTeam = [
   {
     name: 'Aiska Karki',
     role: 'Social Media Intern',
-    image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=400&q=80',
+    image: '/team-aiska-karki.jpg',
     alt: 'Aiska Karki, Social Media Intern',
   },
   {
