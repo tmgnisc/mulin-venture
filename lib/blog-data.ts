@@ -27,7 +27,7 @@ Offices need green spaces because access to living plants is linked with better 
 
 A good office greening plan starts with the light each area receives. It then matches plant size, placement and care needs to the team, instead of filling every corner with plants that may struggle. Our [biophilic design service](/services/biophilic-design) follows that light-first approach.
 
-![Office greening in Kathmandu with planter dividers, trailing vines and indoor plants beside work desks](/office-greening-kathmandu.jpg)
+![Simple office lounge with a green moss wall and a small potted plant](/office-greening-kathmandu-simple.jpg)
 
 ## Wellbeing, stress and focus
 
@@ -144,8 +144,8 @@ Nurture through Nature.`,
     category: 'Biophilic Design',
     date: 'December 16, 2026',
     readTime: '6 min read',
-    image: '/office-greening-kathmandu.jpg',
-    alt: 'Office greening in Kathmandu with planter dividers, trailing vines and indoor plants beside work desks',
+    image: '/office-greening-kathmandu-simple.jpg',
+    alt: 'Simple office lounge with a green moss wall and a small potted plant',
     author: 'Monica Neupane',
   },
   {
