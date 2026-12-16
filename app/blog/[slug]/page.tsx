@@ -15,11 +15,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getBlogPost(slug)
   if (!post) return {}
   return {
-    title: { absolute: `${post.title} | Mulin Venture Nepal` },
+    title: { absolute: `${post.seoTitle ?? post.title} | Mulin Venture Nepal` },
     description: post.excerpt,
     alternates: { canonical: `/blog/${slug}` },
     openGraph: {
-      title: post.title,
+      title: post.seoTitle ?? post.title,
       description: post.excerpt,
       url: `https://www.mulinventure.com/blog/${slug}`,
       siteName: 'Mulin Venture',
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     twitter: {
       card: 'summary_large_image',
-      title: post.title,
+      title: post.seoTitle ?? post.title,
       description: post.excerpt,
       images: [post.image],
     },

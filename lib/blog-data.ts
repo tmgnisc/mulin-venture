@@ -1,6 +1,7 @@
 export type BlogPost = {
   slug: string
   title: string
+  seoTitle?: string
   excerpt: string
   content: string
   category: string
@@ -15,6 +16,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'office-greening-kathmandu',
     title: 'Office Greening in Kathmandu: Why Offices Need Green Spaces',
+    seoTitle: 'Office Greening in Kathmandu Guide',
     excerpt:
       'Office greening in Kathmandu can support focus, wellbeing and a calmer workplace. See collections by team size and plan yours today.',
     content: `Office greening in Kathmandu is not just decoration. It is a practical way to bring living nature into the place where many people spend most of their working day.
