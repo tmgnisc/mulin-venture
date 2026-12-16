@@ -27,7 +27,7 @@ Offices need green spaces because access to living plants is linked with better 
 
 A good office greening plan starts with the light each area receives. It then matches plant size, placement and care needs to the team, instead of filling every corner with plants that may struggle. Our [biophilic design service](/services/biophilic-design) follows that light-first approach.
 
-![Simple office with green plants on desks and shelves in natural light](/office-greening-kathmandu-office-plants.jpg)
+![Simple white office workspace with a few green plants on desks](/office-greening-kathmandu-workspace.jpg)
 
 ## Wellbeing, stress and focus
 
