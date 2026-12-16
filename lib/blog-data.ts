@@ -13,6 +13,142 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'office-greening-kathmandu',
+    title: 'Office Greening in Kathmandu: Why Offices Need Green Spaces',
+    excerpt:
+      'Office greening in Kathmandu can support focus, wellbeing and a calmer workplace. See collections by team size and plan yours today.',
+    content: `Office greening in Kathmandu is not just decoration. It is a practical way to bring living nature into the place where many people spend most of their working day.
+
+When staff can see and reach plants at their desks and in shared spaces, the workplace can feel calmer, more welcoming and easier to focus in. For a business, that makes office greening a wellbeing and workplace-design investment, not only a styling choice.
+
+## The short answer
+
+Offices need green spaces because access to living plants is linked with better perceived attention, creativity, productivity and workplace satisfaction. In Kathmandu, where outdoor air can be unhealthy and nearby green space is limited, bringing nature inside is especially valuable.
+
+A good office greening plan starts with the light each area receives. It then matches plant size, placement and care needs to the team, instead of filling every corner with plants that may struggle. Our [biophilic design service](/services/biophilic-design) follows that light-first approach.
+
+![Office greening in Kathmandu with planter dividers, trailing vines and indoor plants beside work desks](/office-greening-kathmandu.jpg)
+
+## Wellbeing, stress and focus
+
+Plants can change how people experience their workplace. A University of Reading case study found that introducing plants into offices had significant positive effects on perceived attention, creativity and productivity. Removing the plants had significant negative effects on perceived attention, productivity, stress and efficiency ([Hähn, Essah and Blanusa](https://www.tandfonline.com/doi/full/10.1080/17508975.2020.1732859)).
+
+The researchers also found that people were more satisfied with their workplace when they had physical and visual access to plants in their own work areas and in break-out spaces. That is an important design lesson: one plant at reception is not the same as greenery people can actually see and use throughout the day.
+
+A scoping study of biophilic offices also summarised earlier workplace research in which people working around greenery, natural materials and sunlight reported 15% higher wellbeing than people with no connection to natural elements at work ([Matsuoka, Clements-Croome and Xing](https://irep.ntu.ac.uk/id/eprint/54803/)).
+
+For a deeper look at the evidence, read our guide to [how plants in the office help](/blog/how-plants-in-office-help).
+
+## The business case for a green office
+
+The best-known productivity result comes from field experiments led by Marlon Nieuwenhuis. Enriching a bare office with plants increased productivity by 15% in one study setting, while staff also reported better concentration, workplace satisfaction and perceived air quality ([University of Exeter](https://news-archive.exeter.ac.uk/2014/september/title_409094_en.html)).
+
+Treat that figure as a strong signal, not a promise for every office. Workplace studies differ in size, setting and measurement. Still, the practical business case is clear:
+
+- A calmer, more focused workplace supports better day-to-day work.
+- A pleasant green office can help a company recruit and retain people.
+- Planted reception and meeting areas give clients a clear first impression of company values.
+- Living greenery makes sustainability visible to staff and visitors.
+
+Office greening also pairs well with people-focused activities. A [corporate wellbeing workshop](/blog/corporate-wellbeing-workshops-kathmandu) lets a team make plant art together, while the finished pieces continue the green-office idea back at their desks.
+
+## Air, comfort and an honest caution
+
+People in greener offices often rate the air as better. Plants can support comfort, humidity balance and a fresher feeling in the room, especially when they are healthy and placed where people spend time.
+
+Here is the caution we give every client: office plants do not replace ventilation, filtration or proper air handling. Where pollution is a concern, plants should work alongside those systems, not instead of them.
+
+That honest approach matters. Office greening should improve the daily experience of the workplace without making claims that plants alone can solve Kathmandu air pollution.
+
+## Why Kathmandu offices need green spaces
+
+Kathmandu Valley air can become very unhealthy during the dry season. On 11 December 2026, several locations recorded PM2.5 above 200 micrograms per cubic metre, and Kathmandu ranked as the fifth most polluted city in the world that morning ([The Kathmandu Post](https://kathmandupost.com/national/2026/12/11/kathmandu-ranked-fifth-most-polluted-city-in-the-world-on-friday-morning)).
+
+For many employees, the office is where they spend most of the day away from the street. When going outside is unpleasant, nature needs to come inside through desk plants, planter dividers, planted break-out corners and [moss walls or living walls](/products/moss-walls-living-walls).
+
+A green office gives staff a daily connection to nature that the city may not provide. It is a wellbeing benefit employers can offer while also supporting the company's sustainability goals.
+
+## What office greening can include
+
+The right mix depends on light, floor space, team size and how much care the office can manage. A complete plan may combine:
+
+- **Biophilic interior design:** planted layouts matched to desks, meeting rooms, reception and break-out areas.
+- **Desk and floor plants:** pothos, snake plant, monstera, ferns and other species selected for the available light.
+- **Kokedama and living plant art:** moss-ball plants for desks, reception counters and meeting rooms.
+- **Moss walls and green walls:** a living feature that anchors a shared space.
+- **Rooftop and landscape greening:** planted terraces and outdoor break areas through our [landscape and rooftop greening service](/services/landscape-rooftop-greening-design).
+- **Garden and plant maintenance:** regular care so the office stays healthy through our [garden maintenance service](/services/garden-maintenance).
+- **Team workshops:** sustainable art and kokedama sessions through our [plant art workshops](/services/plant-art-workshops).
+
+## Office plant collections by team size
+
+A starter collection helps an office begin without guessing how many plants it needs. These Mulin Venture collections can be adjusted after we check light, layout and budget.
+
+**Small office or startup: 7 to 8 plants**
+
+- Pothos
+- Rubber plant
+- Snake plant
+- Monstera deliciosa
+- Bird's nest fern or asparagus fern
+- Spider plant
+- Jade plant
+- Aloe vera
+
+**Medium office, around 15 or more employees: 18 to 20 plants**
+
+Start with the small-office collection, then add peace lily, areca palm, weeping fig, bird of paradise, ZZ plant, pilea peperomioides, pencil cactus and umbrella tree.
+
+**Large office: 25 or more plants**
+
+Build on the medium collection with dragon plant, fig plant, calathea, alocasia, bamboo palm, Chinese evergreen and anthurium, then size the final number to the floor plan.
+
+Plant varieties, sizes and placement should always follow the light in the room. A bright reception, a shaded desk row and a meeting room with no window need different plants, even inside the same office.
+
+## How to plan office greening in Kathmandu
+
+- **Check the light first.** Note which desks and corners receive direct sun, bright indirect light or low light.
+- **Place plants where people benefit.** Prioritise desks, shared tables, reception and break-out spaces, not only empty corners.
+- **Mix heights and forms.** Combine trailing pothos, upright snake plants, broad monstera leaves and soft ferns for a natural layered look.
+- **Plan care from day one.** Decide who waters, prunes, rotates and replaces plants before installation.
+- **Start with one zone.** A reception, team area or break-out corner can prove the concept before the whole office is planted.
+
+## Frequently asked questions
+
+**Why do offices need green spaces?**
+Green spaces give staff daily contact with living nature. Research links office plants with better perceived attention, creativity, productivity, satisfaction and comfort, although results vary by workplace.
+
+**How many plants does a small office need?**
+A small office or startup can start with 7 to 8 well-placed plants. The final number depends on light, desk layout and how much maintenance the team can manage.
+
+**Can office plants clean Kathmandu air?**
+Plants can support comfort and perceived air quality, but they do not replace ventilation or filtration. Use office greening alongside proper air handling where pollution is a concern.
+
+**Which plants work well in an office?**
+Pothos, snake plant, spider plant, ZZ plant, peace lily, monstera and ferns are common office choices. The best plant still depends on the light and care available in each spot.
+
+**Does Mulin Venture maintain office plants?**
+Yes. Mulin Venture can plan planting around the light in your space and provide ongoing garden and plant maintenance so the greenery stays healthy.
+
+## Plan your green office
+
+To plan office greening in Kathmandu, send us your team size, office location and a few photos of the space. We will look at light, layout and budget, then propose a planted office that fits your team.
+
+**Book a consultation:** [start here](/consultation) or [message us on WhatsApp](https://wa.me/9779847519689)
+
+**Contact:** info@mulinventure.com | +977 9847519689
+
+**Find us:** Mulin Venture studio, Lalitpur, Nepal
+
+Nurture through Nature.`,
+    category: 'Biophilic Design',
+    date: 'December 16, 2026',
+    readTime: '6 min read',
+    image: '/office-greening-kathmandu.jpg',
+    alt: 'Office greening in Kathmandu with planter dividers, trailing vines and indoor plants beside work desks',
+    author: 'Monica Neupane',
+  },
+  {
     slug: 'corporate-wellbeing-workshops-kathmandu',
     title: 'Corporate Wellbeing Workshops in Kathmandu',
     excerpt:
@@ -833,7 +969,7 @@ Introducing plants into the office is a simple, cost-effective, and evidence-bas
 
 Whether you are a small startup or a large corporation, integrating greenery into your workspace is an investment that pays dividends in employee health, satisfaction, and performance. The evidence is clear: plants in the office are not a luxury but a necessity for any organisation that values its people.
 
-For organisations looking to explore biophilic design solutions, [Mulin Venture](https://www.mulinventure.com) offers comprehensive workplace greening services tailored to the specific needs of each client. From initial consultation to ongoing maintenance, their team of experts can help create an office environment that truly nurtures through nature.
+For a Kathmandu-focused plan, read [office greening in Kathmandu](/blog/office-greening-kathmandu). For organisations looking to explore biophilic design solutions, [Mulin Venture](https://www.mulinventure.com) offers comprehensive workplace greening services tailored to the specific needs of each client. From initial consultation to ongoing maintenance, their team of experts can help create an office environment that truly nurtures through nature.
 
 This article was produced in collaboration with [Nirvix Technology](https://www.nirvixtech.com/), a digital solutions provider specialising in web development, custom applications, and technology strategy for businesses across Nepal.`,
     category: 'Biophilic Design',
